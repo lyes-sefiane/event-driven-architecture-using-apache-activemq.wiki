@@ -1,6 +1,6 @@
 The twelve-factor app is a methodology for building cloud-native applications.
 
-# Cloud native ?
+# Cloud Native ?
 
 The Cloud Native Computing Foundation provides an [official definition](https://github.com/cncf/foundation/blob/master/charter.md)
 
