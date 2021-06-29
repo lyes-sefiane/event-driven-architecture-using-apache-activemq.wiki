@@ -1,6 +1,6 @@
 * [Home][home]
 * [Microservices][microservices]
-  * [Cloud Native Twelve Factor Applications][cloud-native-twelve-factor-applications]
+  * [Twelve Factor Applications][cloud-native-twelve-factor-applications]
   * [Asynchronous Messaging][microservices-asynchronous-messaging]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki
