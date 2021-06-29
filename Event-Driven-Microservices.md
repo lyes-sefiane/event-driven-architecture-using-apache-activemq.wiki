@@ -1,3 +1,16 @@
+
+
+<!-- toc -->
+
+- [Spring JMS and Apache ActiveMQ "Classic"](#spring-jms-and-apache-activemq-classic)
+  * [What Is JMS ?](#what-is-jms-)
+  * [What Is ActiveMQ ?](#what-is-activemq-)
+  * [Message Delivery Models](#message-delivery-models)
+    + [Point-to-Point (Queue destination)](#point-to-point-queue-destination)
+    + [Publish/Subscribe (Topic destination)](#publishsubscribe-topic-destination)
+
+<!-- tocstop -->
+
 # Spring JMS and Apache ActiveMQ "Classic"
 
 ## What Is JMS ?
