@@ -1,4 +1,3 @@
-# My menu
 * [Home][home]
 * [Microservices][microservices]
   * [Microservices Asynchronous Messaging][microservices-asynchronous-messaging]
