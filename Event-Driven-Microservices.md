@@ -1,6 +1,4 @@
-Welcome to the publisher-subscriber-microservices wiki!
-
-# Spring Boot JMS with ActiveMQ "Classic"
+# Spring JMS and Apache ActiveMQ "Classic"
 
 ## What Is JMS ?
 
