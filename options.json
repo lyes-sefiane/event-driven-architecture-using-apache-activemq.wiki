@@ -6,8 +6,9 @@
   },
   "rules": {
     "order": [
-      "Home.md"
-	  "Event-Driven-Microservices.md"
+	  "Home.md",
+      "Microservices.md",
+      "Microservices Asynchronous Messaging.md"
     ]
   },
   "separator": "~",
