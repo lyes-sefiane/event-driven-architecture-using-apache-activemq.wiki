@@ -1,6 +1,6 @@
 * [Home][home]
 * [Microservices][microservices]
-  * [Microservices Asynchronous Messaging][microservices-asynchronous-messaging]
+  * [Asynchronous Messaging][microservices-asynchronous-messaging]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki
 [microservices]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Microservices
