@@ -1,7 +1,7 @@
 # My menu
 * Start a line with an asterisk
-* Food
-  * Fruits
+* [Technical documentation][techdocs]
+  * [Technical documentation][techdocs]
     * Oranges
     * Apples
 
