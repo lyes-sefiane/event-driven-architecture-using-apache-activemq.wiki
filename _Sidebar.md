@@ -1,10 +1,8 @@
 # My menu
-* Start a line with an asterisk
-* [Technical documentation][techdocs]
-  * [Technical documentation][techdocs]
-    * Oranges
-    * Apples
+* [Home][home]
+* [Microservices][microservices]
+  * [Microservices Asynchronous Messaging][microservices-asynchronous-messaging]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki
+[microservices]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Microservices
+[microservices-asynchronous-messaging]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Microservices-Asynchronous-Messaging
