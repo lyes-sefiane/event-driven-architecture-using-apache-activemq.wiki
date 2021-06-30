@@ -35,3 +35,8 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker.png" width="25%"/>
 </p>
+
+## Docker Compose
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-compose.png" width="25%"/>
+</p>
