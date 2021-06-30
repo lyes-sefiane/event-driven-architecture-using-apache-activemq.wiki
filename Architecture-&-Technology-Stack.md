@@ -18,12 +18,14 @@
 
 "_Consul is a service mesh solution providing a full featured control plane with service discovery, configuration, and segmentation functionality. Each of these features can be used individually as needed, or they can be used together to build a full service mesh._" [[2]](https://www.consul.io/docs/intro)
 
+
 ## Zipkin
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin.png" width="25%"/>
 </p>
 
 "_Zipkin is a distributed tracing system. It helps gather timing data needed to troubleshoot latency problems in service architectures. Features include both the collection and lookup of this data._" [[3]](https://zipkin.io/)
+
 
 ## Spring Boot
 <p align="center">
@@ -42,6 +44,7 @@ _Java Spring Boot (Spring Boot) is a tool that makes developing web application 
 ```
 _These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[4]](https://www.ibm.com/cloud/learn/java-spring-boot) [[5]](https://spring.io/projects/spring-boot) Example : JmsAutoConfiguration.
 
+
 ## Spring Cloud
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Cloud.png" width="20%"/>
@@ -58,12 +61,14 @@ _These features work together to provide you with a tool that allows you to set 
 ### Spring Cloud Sleuth
 "_Spring Cloud Sleuth provides Spring Boot auto-configuration for distributed tracing. If spring-cloud-sleuth-zipkin is available then the app will generate and report Zipkin-compatible traces via HTTP._" [[10]](https://spring.io/projects/spring-cloud-sleuth)  
 
+
 ## Docker
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker.png" width="25%"/>
 </p>
 
 "_Docker is an open source containerization platform. It enables developers to package applications into containers standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment._" [[11]](https://www.ibm.com/cloud/learn/docker) 
+
 
 ## Docker Compose
 <p align="center">
