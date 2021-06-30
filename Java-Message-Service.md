@@ -1,5 +1,3 @@
-
-
 <!-- toc -->
 
   * [What Is JMS ?](#what-is-jms-)
@@ -24,5 +22,9 @@ JMS supports two different message delivery models:
 *"In this model, a message is delivered from a producer to one consumer. The messages are delivered to the destination, which is a queue, and then delivered to one of the consumers registered for the queue. 
 While any number of producers can send messages to the queue, each message is guaranteed to be delivered, and consumed by one consumer. If no consumers are registered to consume the messages, the queue holds them until a consumer registers to consume them."* [[1]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
+[[images/producer-consumer.PNG]]
+
 ### Publish/Subscribe (Topic destination)
 *"In this model, a message is delivered from a producer to any number of consumers. Messages are delivered to the topic destination, and then to all active consumers who have subscribed to the topic. In addition, any number of producers can send messages to a topic destination, and each message can be delivered to any number of subscribers. If there are no consumers registered, the topic destination doesn't hold messages unless it has durable subscription for inactive consumers. A durable subscription represents a consumer registered with the topic destination that can be inactive at the time the messages are sent to the topic."* [[1]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
+
+[[images/publisher-subscriber.PNG]]
