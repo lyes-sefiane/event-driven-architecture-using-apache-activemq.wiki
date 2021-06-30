@@ -16,10 +16,14 @@
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hashicorp-consul.png" width="50%"/>
 </p>
 
+"_Consul is a service mesh solution providing a full featured control plane with service discovery, configuration, and segmentation functionality. Each of these features can be used individually as needed, or they can be used together to build a full service mesh._" [[2]](https://www.consul.io/docs/intro)
+
 ## Zipkin
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin.png" width="25%"/>
 </p>
+
+"_Zipkin is a distributed tracing system. It helps gather timing data needed to troubleshoot latency problems in service architectures. Features include both the collection and lookup of this data._" [[3]](https://zipkin.io/)
 
 ## Spring Boot
 <p align="center">
@@ -36,17 +40,17 @@ _Java Spring Boot (Spring Boot) is a tool that makes developing web application 
 
 3. The ability to create standalone applications
 ```
-_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[2]](https://www.ibm.com/cloud/learn/java-spring-boot) Example : JmsAutoConfiguration.
+_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[4]](https://www.ibm.com/cloud/learn/java-spring-boot) Example : JmsAutoConfiguration.
 
 ## Spring Cloud
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Cloud.png" width="20%"/>
 </p>
 
-"_Spring Cloud allows developers to implement things such as distributed configuration, service registration, load balancing, the circuit breaker pattern, and more. It provides these tools to implement many common patterns in distributed systems._" [[3]](https://spring.io/projects/spring-cloud)
+"_Spring Cloud allows developers to implement things such as distributed configuration, service registration, load balancing, the circuit breaker pattern, and more. It provides these tools to implement many common patterns in distributed systems._" [[5]](https://spring.io/projects/spring-cloud)
 
 ### Spring Cloud Gateway
-"_Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring._" [[4]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/)
+"_Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring._" [[6]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/)
 
 ### Spring Cloud Consul
 
