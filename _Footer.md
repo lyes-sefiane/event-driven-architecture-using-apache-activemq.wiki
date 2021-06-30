@@ -1,11 +1,11 @@
-On my school notebooks
+_"On my school notebooks_
 
-On my school desk and the trees
+_On my school desk and the trees_
 
-On the sand on the snow
+_On the sand on the snow_
 
-I write your name
+_I write your name_
 
-...
+_Freedom "_
 
-~ Freedom.
+[Paul Éluard]
