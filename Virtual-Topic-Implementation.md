@@ -23,7 +23,7 @@
 
 ## Consul
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hashicorp-consul.png" width="30%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hashicorp-consul.png" width="50%"/>
 </p>
 
 ## Zipkin
