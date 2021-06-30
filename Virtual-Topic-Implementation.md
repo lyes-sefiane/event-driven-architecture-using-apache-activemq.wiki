@@ -13,7 +13,7 @@
 
 ## Spring Boot
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Boot.png" width="40%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Boot.png" width="30%"/>
 </p>
 
 ## Spring Cloud
