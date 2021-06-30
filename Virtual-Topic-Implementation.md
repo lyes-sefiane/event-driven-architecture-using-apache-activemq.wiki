@@ -9,12 +9,24 @@
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq.png" width="50%"/>
 </p>
 
-*"Apache ActiveMQ® is the most popular open source, multi-protocol, Java-based message broker. It supports industry standard protocols so users get the benefits of client choices across a broad range of languages and platforms.... ActiveMQ offers the power and flexibility to support any messaging use-case."* [[2]](https://activemq.apache.org/)
+*"Apache ActiveMQ® is the most popular open source, multi-protocol, Java-based message broker. It supports industry standard protocols so users get the benefits of client choices across a broad range of languages and platforms.... ActiveMQ offers the power and flexibility to support any messaging use-case."* [[1]](https://activemq.apache.org/)
 
 ## Spring Boot
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Boot.png" width="30%"/>
 </p>
+
+"_Java Spring Framework (Spring Framework) is a popular, open source, enterprise-level framework for creating standalone, production-grade applications that run on the Java Virtual Machine (JVM)._
+
+_Java Spring Boot (Spring Boot) is a tool that makes developing web application and microservices with Spring Framework faster and easier through three core capabilities:_
+```
+1. Autoconfiguration
+
+2. An opinionated approach to configuration
+
+3. The ability to create standalone applications
+```
+_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[2]](https://www.ibm.com/cloud/learn/java-spring-boot)
 
 ## Spring Cloud
 <p align="center">
