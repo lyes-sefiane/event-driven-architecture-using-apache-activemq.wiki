@@ -33,6 +33,11 @@ _These features work together to provide you with a tool that allows you to set 
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Cloud.png" width="20%"/>
 </p>
 
+"_Spring Cloud allows developers to implement things such as distributed configuration, service registration, load balancing, the circuit breaker pattern, and more. It provides these tools to implement many common patterns in distributed systems._" [[3]](https://spring.io/projects/spring-cloud)
+
+### Spring Cloud Gateway
+"_Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring._" [[4]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/)
+
 ## Consul
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hashicorp-consul.png" width="50%"/>
