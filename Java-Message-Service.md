@@ -2,7 +2,6 @@
 
 <!-- toc -->
 
-- [Spring JMS and Apache ActiveMQ "Classic"](#spring-jms-and-apache-activemq-classic)
   * [What Is JMS ?](#what-is-jms-)
   * [What Is ActiveMQ ?](#what-is-activemq-)
   * [Message Delivery Models](#message-delivery-models)
