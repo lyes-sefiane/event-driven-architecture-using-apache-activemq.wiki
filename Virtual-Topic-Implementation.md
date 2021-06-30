@@ -62,8 +62,10 @@ _These features work together to provide you with a tool that allows you to set 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker.png" width="25%"/>
 </p>
+"_Docker is an open source containerization platform. It enables developers to package applications into containers—standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment._" [[11]](https://www.ibm.com/cloud/learn/docker) 
 
 ## Docker Compose
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-compose.png" width="40%"/>
 </p>
+"_Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration._" [[12]](https://docs.docker.com/compose/) 
