@@ -36,7 +36,7 @@ _Java Spring Boot (Spring Boot) is a tool that makes developing web application 
 
 3. The ability to create standalone applications
 ```
-_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[2]](https://www.ibm.com/cloud/learn/java-spring-boot)
+_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" Example : JmsAutoConfiguration [[2]](https://www.ibm.com/cloud/learn/java-spring-boot)
 
 ## Spring Cloud
 <p align="center">
