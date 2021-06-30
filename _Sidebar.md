@@ -1,7 +1,7 @@
 * [Home][home]
 * [Microservices][microservices]
   * [Twelve Factor Applications][cloud-native-twelve-factor-applications]
-  * [Asynchronous Messaging][microservices-asynchronous-messaging]
+  * [Java Message Service][microservices-asynchronous-messaging]
   * [Pub/Sub Architecture][pub-sub-architecture]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki
