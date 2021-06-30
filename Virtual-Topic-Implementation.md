@@ -40,17 +40,17 @@ _Java Spring Boot (Spring Boot) is a tool that makes developing web application 
 
 3. The ability to create standalone applications
 ```
-_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[4]](https://www.ibm.com/cloud/learn/java-spring-boot) Example : JmsAutoConfiguration.
+_These features work together to provide you with a tool that allows you to set up a Spring-based application with minimal configuration and setup._" [[4]](https://www.ibm.com/cloud/learn/java-spring-boot) [[5]](https://spring.io/projects/spring-boot) Example : JmsAutoConfiguration.
 
 ## Spring Cloud
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Cloud.png" width="20%"/>
 </p>
 
-"_Spring Cloud allows developers to implement things such as distributed configuration, service registration, load balancing, the circuit breaker pattern, and more. It provides these tools to implement many common patterns in distributed systems._" [[5]](https://spring.io/projects/spring-cloud)
+"_Spring Cloud allows developers to implement things such as distributed configuration, service registration, load balancing, the circuit breaker pattern, and more. It provides these tools to implement many common patterns in distributed systems._" [[6]](https://spring.io/projects/spring-cloud)
 
 ### Spring Cloud Gateway
-"_Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring._" [[6]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/)
+"_Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring._" [[7]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/) [[8]](https://spring.io/projects/spring-cloud-gateway)
 
 ### Spring Cloud Consul
 
