@@ -2,7 +2,7 @@
 * [Microservices][microservices]
   * [Twelve Factor Applications][cloud-native-twelve-factor-applications]
   * [Java Message Service][java-message-service]
-  * [Virtual Topic Implementation][virtual-topic-implementation]
+  * [Architecture & Technology Stack][virtual-topic-implementation]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki
 [microservices]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Microservices
