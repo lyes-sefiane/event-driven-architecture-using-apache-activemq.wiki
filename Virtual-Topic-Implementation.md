@@ -53,9 +53,10 @@ _These features work together to provide you with a tool that allows you to set 
 "_Spring Cloud Gateway provides a library for building API gateways on top of Spring and Java. It provides a flexible way of routing requests based on a number of criteria, as well as focuses on cross-cutting concerns such as security, resiliency, and monitoring._" [[7]](https://tanzu.vmware.com/developer/guides/spring/scg-what-is/) [[8]](https://spring.io/projects/spring-cloud-gateway)
 
 ### Spring Cloud Consul
+"_Spring Cloud Consul provides Consul integrations for Spring Boot apps through autoconfiguration and binding to the Spring Environment and other Spring programming model idioms. With a few simple annotations you can quickly enable and configure the common patterns inside your application and build large distributed systems with Hashicorp’s Consul._" [[9]](https://spring.io/projects/spring-cloud-consul) 
 
 ### Spring Cloud Sleuth
-
+"_Spring Cloud Sleuth provides Spring Boot auto-configuration for distributed tracing. If spring-cloud-sleuth-zipkin is available then the app will generate and report Zipkin-compatible traces via HTTP._" [[10]](https://spring.io/projects/spring-cloud-sleuth)  
 
 ## Docker
 <p align="center">
