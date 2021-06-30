@@ -13,8 +13,9 @@
 
 ## Spring Boot
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Boot.png" width="50%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/Spring Boot.png" width="40%"/>
 </p>
+
 ## Spring Cloud
 ## Consul
 ## Zipkin
