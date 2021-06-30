@@ -8,4 +8,4 @@
 [microservices]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Microservices
 [cloud-native-twelve-factor-applications]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Cloud-Native-Twelve-Factor-Applications
 [java-message-service]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Java-Message-Service
-[virtual-topic-design-implementation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Virtual-Topic-Design-&-Implementation
+[virtual-topic-design-implementation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Virtual-Topic-Implementation
