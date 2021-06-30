@@ -32,3 +32,6 @@
 </p>
 
 ## Docker
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker.png" width="25%"/>
+</p>
