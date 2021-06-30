@@ -1,7 +1,6 @@
 <!-- toc -->
 
   * [What Is JMS ?](#what-is-jms-)
-  * [What Is ActiveMQ ?](#what-is-activemq-)
   * [Message Delivery Models](#message-delivery-models)
     + [Point-to-Point (Queue destination)](#point-to-point-queue-destination)
     + [Publish/Subscribe (Topic destination)](#publishsubscribe-topic-destination)
@@ -11,12 +10,6 @@
 # What Is JMS ?
 
 The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ. [[1]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
-
-# What Is ActiveMQ ?
-
-[[images/activemq.png]]
-
-*"Apache ActiveMQ® is the most popular open source, multi-protocol, Java-based message broker. It supports industry standard protocols so users get the benefits of client choices across a broad range of languages and platforms.... ActiveMQ offers the power and flexibility to support any messaging use-case."* [[2]](https://activemq.apache.org/)
 
 # Message Delivery Models
 JMS supports two different message delivery models:
