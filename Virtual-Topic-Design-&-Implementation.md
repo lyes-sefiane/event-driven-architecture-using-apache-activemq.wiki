@@ -4,7 +4,7 @@
 
 # Technology Stack
 
-## Apache ActiveMQ ?
+## Apache ActiveMQ
 
 [[images/activemq.png]]
 
