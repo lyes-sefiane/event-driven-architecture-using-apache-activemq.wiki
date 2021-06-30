@@ -22,5 +22,9 @@
 </p>
 
 ## Consul
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hashicorp-consul.png" width="30%"/>
+</p>
+
 ## Zipkin
 ## Docker
