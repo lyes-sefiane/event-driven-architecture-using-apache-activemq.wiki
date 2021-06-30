@@ -28,7 +28,7 @@
 
 ## Zipkin
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin.png" width="50%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin.png" width="30%"/>
 </p>
 
 ## Docker
