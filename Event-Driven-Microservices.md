@@ -28,12 +28,12 @@ _The microservice architecture enables the rapid, frequent and reliable delivery
 
 _The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ._ [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
-# Message Delivery Models
+## Message Delivery Models
 JMS supports two different message delivery models:
 
 ### Point-to-Point (Queue destination)
 *"In this model, a message is delivered from a producer to one consumer. The messages are delivered to the destination, which is a queue, and then delivered to one of the consumers registered for the queue. 
-While any number of producers can send messages to the queue, each message is guaranteed to be delivered, and consumed by one consumer. If no consumers are registered to consume the messages, the queue holds them until a consumer registers to consume them."* [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
+While any number of producers can send messages to the queue, each message is guaranteed to be delivered, and consumed by one consumer. If no consumers are registered to consume the messages, the queue holds them until a consumer registers to consume them."* [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html) "_So Queues implement a reliable load balancer in JMS_." [[4]](https://activemq.apache.org/how-does-a-queue-compare-to-a-topic.html)
 
 [[images/producer-consumer.PNG]]
 
@@ -41,3 +41,12 @@ While any number of producers can send messages to the queue, each message is gu
 *"In this model, a message is delivered from a producer to any number of consumers. Messages are delivered to the topic destination, and then to all active consumers who have subscribed to the topic. In addition, any number of producers can send messages to a topic destination, and each message can be delivered to any number of subscribers. If there are no consumers registered, the topic destination doesn't hold messages unless it has durable subscription for inactive consumers. A durable subscription represents a consumer registered with the topic destination that can be inactive at the time the messages are sent to the topic."* [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
 [[images/publisher-subscriber.PNG]]
+
+### Virtual Topics (Virtual Destinations)
+
+Virtual topics are a combination of topics and queues.
+
+"_The idea behind virtual topics is that producers send to a topic in the usual JMS way. Consumers can continue to use the Topic semantics in the JMS specification. However if the topic is virtual, consumer can consume from a physical queue for a logical topic subscription, allowing many consumers to be running on many machines & threads to load balance the load._" [[4]](https://activemq.apache.org/virtual-destinations.html)
+
+[[images/publisher-subscriber-virtual-topic.PNG]]
+
