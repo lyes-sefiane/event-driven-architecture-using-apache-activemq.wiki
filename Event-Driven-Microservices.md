@@ -9,6 +9,18 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 [architecture-technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture-&-Technology-Stack
 [installation-testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation-&-Testing
 
+
+**Table Of Contents**
+
+* [What is event-driven architecture ?](#what-is-event-driven-architecture-)
+* [What are microservices ?](#what-are-microservices-)
+* [What Is Java Message Service ?](#what-is-java-message-service-)
+* [Message Delivery Models](#message-delivery-models)
+  * [Point-to-Point (Queue destination)](#point-to-point-queue-destination)
+  * [Publish/Subscribe (Topic destination)](#publishsubscribe-topic-destination)
+  * [Virtual Topics (Virtual Destinations)](#virtual-topics-virtual-destinations)
+* [Objective](#objective)
+
 # What is event-driven architecture ?
 
 _Event Driven Architecture (EDA), is the pattern enabling the service to service communication via events and handling data changes as events. It highly supports loosely coupling and autonomous design principles._ [[1]](https://medium.com/google-cloud/different-microservices-cloud-native-architecture-flavors-how-google-cloud-supports-those-de2828fc7e4a)
@@ -49,3 +61,6 @@ Virtual topics are a combination of topics and queues.
 
 [[images/publisher-subscriber-virtual-topic.PNG]]
 
+# Objective
+
+The purpose of this study is to implement service to service communication via event (message) based on Virtual Topics in the microservices architecture context with Java Ecosystem ( [Technology Stack](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture-&-Technology-Stack) ).
