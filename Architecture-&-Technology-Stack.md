@@ -76,3 +76,7 @@ _These features work together to provide you with a tool that allows you to set 
 </p>
 
 "_Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration._" [[12]](https://docs.docker.com/compose/) 
+
+# Installation & Testing
+
+-> [Installation & Testing](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation-&-Testing) 
