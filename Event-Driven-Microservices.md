@@ -1,6 +1,6 @@
 Welcome to the Publisher/Subscriber Microservices Sample wiki!
 
-**Related Pages**
+**Included Pages**
 
 * [Architecture & Technology Stack][architecture-technology-stack]
 * [Installation & Testing][installation-testing]
