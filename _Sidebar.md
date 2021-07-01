@@ -1,4 +1,5 @@
-* [Microservices Asynchronous Messaging][home]
+* [Home][home]
+* [Microservices Asynchronous Messaging][microservices]
   * [Twelve Factor Applications][cloud-native-twelve-factor-applications]
   * [Java Message Service][java-message-service]
   * [Architecture & Technology Stack][architecture-technology-stack]
