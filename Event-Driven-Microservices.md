@@ -9,22 +9,35 @@ Welcome to the publisher-subscriber-microservices wiki!
 
 <!-- tocstop -->
 
+# What is event-driven architecture ?
+
 _Event Driven Architecture (EDA), is the pattern enabling the service to service communication via events and handling data changes as events. It highly supports loosely coupling and autonomous design principles._ [[1]](https://medium.com/google-cloud/different-microservices-cloud-native-architecture-flavors-how-google-cloud-supports-those-de2828fc7e4a)
+
+# What are microservices?
+_Microservices (also known as the microservice architecture), is an architectural style that structures an application as a collection of services that are_
+
+* Highly maintainable and testable
+* Loosely coupled
+* Independently deployable
+* Organized around business capabilities
+* Owned by a small team
+
+_The microservice architecture enables the rapid, frequent and reliable delivery of large, complex applications._ [[2]](https://microservices.io/)
 
 # What Is Java Message Service ?
 
-The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ. [[2]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
+The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ. [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
 # Message Delivery Models
 JMS supports two different message delivery models:
 
 ### Point-to-Point (Queue destination)
 *"In this model, a message is delivered from a producer to one consumer. The messages are delivered to the destination, which is a queue, and then delivered to one of the consumers registered for the queue. 
-While any number of producers can send messages to the queue, each message is guaranteed to be delivered, and consumed by one consumer. If no consumers are registered to consume the messages, the queue holds them until a consumer registers to consume them."* [[2]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
+While any number of producers can send messages to the queue, each message is guaranteed to be delivered, and consumed by one consumer. If no consumers are registered to consume the messages, the queue holds them until a consumer registers to consume them."* [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
 [[images/producer-consumer.PNG]]
 
 ### Publish/Subscribe (Topic destination)
-*"In this model, a message is delivered from a producer to any number of consumers. Messages are delivered to the topic destination, and then to all active consumers who have subscribed to the topic. In addition, any number of producers can send messages to a topic destination, and each message can be delivered to any number of subscribers. If there are no consumers registered, the topic destination doesn't hold messages unless it has durable subscription for inactive consumers. A durable subscription represents a consumer registered with the topic destination that can be inactive at the time the messages are sent to the topic."* [[2]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
+*"In this model, a message is delivered from a producer to any number of consumers. Messages are delivered to the topic destination, and then to all active consumers who have subscribed to the topic. In addition, any number of producers can send messages to a topic destination, and each message can be delivered to any number of subscribers. If there are no consumers registered, the topic destination doesn't hold messages unless it has durable subscription for inactive consumers. A durable subscription represents a consumer registered with the topic destination that can be inactive at the time the messages are sent to the topic."* [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
 [[images/publisher-subscriber.PNG]]
