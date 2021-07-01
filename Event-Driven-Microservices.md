@@ -26,7 +26,7 @@ _The microservice architecture enables the rapid, frequent and reliable delivery
 
 # What Is Java Message Service ?
 
-The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ. [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
+_The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ._ [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
 # Message Delivery Models
 JMS supports two different message delivery models:
