@@ -2,6 +2,9 @@ Welcome to the publisher-subscriber-microservices wiki!
 
 <!-- toc -->
 
+
+  * [What is event-driven architecture ?](#what-is-event-driven-architecture-)
+  * [What are microservices ?](#what-are-microservices-)
   * [What Is JMS ?](#what-is-jms-)
   * [Message Delivery Models](#message-delivery-models)
     + [Point-to-Point (Queue destination)](#point-to-point-queue-destination)
@@ -13,7 +16,7 @@ Welcome to the publisher-subscriber-microservices wiki!
 
 _Event Driven Architecture (EDA), is the pattern enabling the service to service communication via events and handling data changes as events. It highly supports loosely coupling and autonomous design principles._ [[1]](https://medium.com/google-cloud/different-microservices-cloud-native-architecture-flavors-how-google-cloud-supports-those-de2828fc7e4a)
 
-# What are microservices?
+# What are microservices ?
 _Microservices (also known as the microservice architecture), is an architectural style that structures an application as a collection of services that are_
 
 * Highly maintainable and testable
