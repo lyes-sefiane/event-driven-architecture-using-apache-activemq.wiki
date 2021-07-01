@@ -1,16 +1,13 @@
-Welcome to the publisher-subscriber-microservices wiki!
+Welcome to the Publisher/Subscriber Microservices Sample wiki!
 
-<!-- toc -->
+**Related Pages**
 
+* [Architecture & Technology Stack][architecture-technology-stack]
+* [Installation & Testing][installation-testing]
 
-  * [What is event-driven architecture ?](#what-is-event-driven-architecture-)
-  * [What are microservices ?](#what-are-microservices-)
-  * [What Is JMS ?](#what-is-jms-)
-  * [Message Delivery Models](#message-delivery-models)
-    + [Point-to-Point (Queue destination)](#point-to-point-queue-destination)
-    + [Publish/Subscribe (Topic destination)](#publishsubscribe-topic-destination)
-
-<!-- tocstop -->
+[home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
+[architecture-technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture-&-Technology-Stack
+[installation-testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation-&-Testing
 
 # What is event-driven architecture ?
 
