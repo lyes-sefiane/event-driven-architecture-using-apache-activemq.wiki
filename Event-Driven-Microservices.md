@@ -15,7 +15,7 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 * [What is Event-Driven Architecture ?](#what-is-event-driven-architecture-)
 * [What are Microservices ?](#what-are-microservices-)
 * [What Is Java Message Service ?](#what-is-java-message-service-)
-* [Message Delivery Models](#message-delivery-models)
+* [ActiveMQ Message Delivery Models](#activemq-message-delivery-models)
   * [Point-to-Point (Queue destination)](#point-to-point-queue-destination)
   * [Publish/Subscribe (Topic destination)](#publishsubscribe-topic-destination)
   * [Virtual Topics (Virtual Destinations)](#virtual-topics-virtual-destinations)
@@ -40,7 +40,7 @@ _The microservice architecture enables the rapid, frequent and reliable delivery
 
 _The Java Message Service (JMS) was designed to make it easy to develop business applications that asynchronously send and receive business data and events. JMS defines a set of interfaces and semantics that allow Java applications to communicate with other messaging implementations. A JMS implementation is known as a JMS provider, such as : Apache ActiveMQ._ [[3]](https://www.oracle.com/technical-resources/articles/java/intro-java-message-service.html)
 
-# Message Delivery Models
+# ActiveMQ Message Delivery Models
 
 ### Point-to-Point (Queue destination)
 *"In this model, a message is delivered from a producer to one consumer. The messages are delivered to the destination, which is a queue, and then delivered to one of the consumers registered for the queue. 
