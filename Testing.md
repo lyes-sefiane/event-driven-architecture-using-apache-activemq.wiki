@@ -15,8 +15,8 @@ Body
 # Case 1 : Message Delivered & Consumed Properly
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images//activemq-v-topic.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images//activemq-c-queue.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-v-topic.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-c-queue.PNG" width="100%"/>
 </p>
 
 ## Logs
@@ -28,3 +28,52 @@ subscriber-service_2  | INFO [subscriber-service,60e31cb29f11360497323595e099d30
 ```
 
 # Case 2 : Message Delivered Properly & An Exception Occurred While Consuming it
+
+* 07 Re-delivery attempt before moving the message to the dead-letter queue.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-v-topic-2.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-c-queue-2.PNG" width="100%"/>
+</p>
+
+## Logs
+
+```
+publisher-service_2   | INFO [publisher-service,60e322a41a76d5d57afc8fb57f5a3dbf,6ebb37465118c20b] 1 --- [nio-8081-exec-5] com.lsefiane.publisher.jms.JmsSender     : Sending : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...) to : VirtualTopic.order
+
+subscriber-service_2  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,76fd2bb2ab250635] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_2  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+
+subscriber-service_1  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,9c9d2d393330218c] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_1  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+
+subscriber-service_3  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,af32c54d80a45141] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_3  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+
+subscriber-service_2  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,9dc10e2cd5dd4401] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_2  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+
+subscriber-service_1  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,9153cc2c79981404] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_1  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+
+subscriber-service_3  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,62b7aadbd6d1e4d6] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_3  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+
+subscriber-service_2  | INFO [subscriber-service,60e322a41a76d5d57afc8fb57f5a3dbf,010b45cfe015e173] 1 --- [ntContainer#0-1] com.lsefiane.subscriber.jms.JmsReceiver  : Received : Order(id=2df4264a-5d15-494b-ba0e-a60f5fc03c37, timestamp=05-07-2021 15:17:56, description=description sample...)
+
+subscriber-service_2  | ERROR [subscriber-service,,] 1 --- [ntContainer#0-1] c.lsefiane.subscriber.config.JmsConfig   : Exception Occurs While Handling Received Message : Unsupported Operation Order ! Status : Unknown
+```
+
+## Zipkin
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-case-2.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-case-2-1.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-case-2-2.PNG" width="100%"/>
+</p>
