@@ -8,10 +8,13 @@ Body
     "description": "description sample..."
 }
 ```
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/usecase-1.PNG" width="100%"/>
+</p>
+
 # Case 1 : Message Delivered & Consumed Properly
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/usecase-1.PNG" width="100%"/>
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images//activemq-v-topic.PNG" width="100%"/>
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images//activemq-c-queue.PNG" width="100%"/>
 </p>
@@ -24,4 +27,4 @@ subscriber-service_2  | INFO [subscriber-service,60e31cb29f11360497323595e099d30
 subscriber-service_2  | INFO [subscriber-service,60e31cb29f11360497323595e099d30c,05a7e3f3e788c9ac] 1 --- [ntContainer#0-1] c.l.s.service.SubscriberService          : Creation Process invocation...
 ```
 
-# Case 2 : Message Delivered Properly & Exception Occurred While Consuming it
+# Case 2 : Message Delivered Properly & An Exception Occurred While Consuming it
