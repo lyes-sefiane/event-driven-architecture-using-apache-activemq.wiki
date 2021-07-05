@@ -39,7 +39,8 @@ subscriber-service_2  | INFO [subscriber-service,60e31cb29f11360497323595e099d30
 ## Zipkin
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-case-1.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-test-1.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-test-1-1.PNG" width="100%"/>
 </p>
 
 # Case 2 : Message Delivered Properly & An Exception Occurred While Consuming it
