@@ -2,11 +2,12 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 
 **Included Pages**
 
-* [Architecture & Technology Stack][architecture-technology-stack]
+* [Architecture][architecture]
+* [Technology Stack][technology-stack]
 * [Installation & Testing][installation-testing]
 
-[home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
-[architecture-technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture-&-Technology-Stack
+[architecture]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture
+[technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack
 [installation-testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation-&-Testing
 
 
@@ -63,4 +64,4 @@ Virtual topics are a combination of topics and queues.
 
 # Objective
 
-The purpose of this study is to implement service to service communication via message processing approach [[5]](https://dzone.com/articles/best-practices-for-event-driven-microservice-archi) and asynchronously based on Virtual Topics in the microservices architecture context with Java Ecosystem ( [Technology Stack](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture-&-Technology-Stack) ).
+The purpose of this study is to implement service to service communication via message processing approach [[5]](https://dzone.com/articles/best-practices-for-event-driven-microservice-archi) and asynchronously based on Virtual Topics in the microservices architecture context with Java Ecosystem ( [Technology Stack](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack) ).
