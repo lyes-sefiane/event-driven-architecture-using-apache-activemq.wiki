@@ -67,4 +67,4 @@ Virtual topics are a combination of topics and queues.
 
 # Objective
 
-The purpose of this study is to implement service to service communication via message processing asynchronously approach [[5]](https://dzone.com/articles/best-practices-for-event-driven-microservice-archi) based on Virtual Topics in the microservices ( [Architecture](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture) ) context with Java Ecosystem ( [Technology Stack](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack) ).
+The purpose of this study is to implement service to service communication via asynchronously message processing approach [[5]](https://dzone.com/articles/best-practices-for-event-driven-microservice-archi) based on Virtual Topics in the microservices ( [Architecture](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture) ) context with Java Ecosystem ( [Technology Stack](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack) ).
