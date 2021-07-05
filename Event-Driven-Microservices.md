@@ -4,11 +4,14 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 
 * [Architecture][architecture]
 * [Technology Stack][technology-stack]
-* [Installation & Testing][installation-testing]
+* [Installation][installation]
+* [Testing][testing]
 
+[home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
 [architecture]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture
 [technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack
-[installation-testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation-&-Testing
+[installation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation
+[testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Testing
 
 
 **Table Of Contents**
