@@ -29,7 +29,7 @@ Consumer.<name>.VirtualTopic.<name>
 
 ## Dead-Letter Strategy
 
-Individual Dead-Letter Strategy (One Per Consumer)
+Individual Dead-Letter Strategy (One Queue Per Consumer)
 
 ```
 <policyEntry queue=">">
