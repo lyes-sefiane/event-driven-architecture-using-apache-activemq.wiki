@@ -45,7 +45,7 @@ subscriber-service_2  | INFO [subscriber-service,60e31cb29f11360497323595e099d30
 
 # Case 2 : Message Delivered Properly & An Exception Occurred While Consuming it
 
-* 07 Re-delivery attempt before moving the message to the dead-letter queue.
+* 06 Re-delivery attempts before moving the message to the dead-letter queue.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-v-topic-2.PNG" width="100%"/>
