@@ -78,14 +78,10 @@ Password : admin
 
 ```
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/virtual-topic.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/queue.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-install.PNG" width="100%"/>
 </p>
 
 # Zipkin
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-1.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-2.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-3.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-4.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-install.PNG" width="100%"/>
 </p>
