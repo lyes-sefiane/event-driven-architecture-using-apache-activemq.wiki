@@ -73,4 +73,8 @@ _These features work together to provide you with a tool that allows you to set 
 
 # Installation & Testing
 
--> [Installation & Testing](https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation-&-Testing) 
+* [Installation][installation]
+* [Testing][testing]
+
+[installation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation
+[testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Testing
