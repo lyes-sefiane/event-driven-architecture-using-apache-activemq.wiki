@@ -73,8 +73,8 @@ _These features work together to provide you with a tool that allows you to set 
 
 # Installation & Testing
 
-* [Installation][installation]
+* [Development Environment][development-environment]
 * [Testing][testing]
 
-[installation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Installation
+[development-environment]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Development-Environment
 [testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Testing
