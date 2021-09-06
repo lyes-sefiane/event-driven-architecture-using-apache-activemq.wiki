@@ -7,8 +7,7 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
   * [The Twelve Factor App Methodology][the-twelve-factor-app-methodology]
   * [Development Environment][development-environment]
   * [Testing][testing]
-  * [Orchestration][orchestration]
-     * [Docker Swarm Deployment][docker-swarm-deployment]
+  * [Docker Swarm Deployment][docker-swarm-deployment]
 
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
@@ -17,7 +16,6 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 [the-twelve-factor-app-methodology]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/The-Twelve-Factor-App-Methodology
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Testing
-[orchestration]: ""
 [docker-swarm-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
 
 
