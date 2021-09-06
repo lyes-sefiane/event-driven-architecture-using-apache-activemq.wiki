@@ -8,7 +8,7 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
   * [Development Environment][development-environment]
   * [Testing][testing]
   * [Orchestration][orchestration]
-     * [Docker Swarm][docker-swarm]
+     * [Docker Swarm Deployment][docker-swarm-deployment]
 
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
@@ -18,7 +18,7 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Testing
 [orchestration]: ""
-[docker-swarm]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Docker-Swarm
+[docker-swarm-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
 
 
 **Table Of Contents**
