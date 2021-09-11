@@ -1,12 +1,22 @@
 **Table Of Contents**
 
 * [Postman](#postman)
-* [Case 1 : Message Delivered & Consumed Properly](#case-1--message-delivered--consumed-properly)
+* [Case 1 : Message Delivery](#case-1--message-delivered--consumed-properly)
   * [Logs](#logs)
   * [Zipkin](#zipkin)
-* [Case 2 : Message Delivered Properly & An Exception Occurred While Consuming it](#case-2--message-delivered-properly--an-exception-occurred-while-consuming-it)
+* [Case 2 : Dead Letter Queue](#case-2--message-delivered-properly--an-exception-occurred-while-consuming-it)
   * [Logs](#logs-1)
   * [Zipkin](#zipkin-1)
+
+# Configuration
+
+* 1 instance : Consul
+* 1 instance : ActiveMQ
+* 1 instance : Zipkin
+* 1 instance : Gateway Service
+* 2 instance : Publisher Service
+* 3 instance : Subscriber Service
+
 
 # Postman
 
