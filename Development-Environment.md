@@ -18,8 +18,8 @@ Creating publisher-service  ... done
 * 1 instance  : Subscriber Service
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker containers.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker images.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker containers-v2.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker images-v2.PNG" width="100%"/>
 </p>
 
 # Consul
