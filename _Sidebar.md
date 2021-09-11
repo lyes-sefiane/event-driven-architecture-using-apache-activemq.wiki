@@ -3,7 +3,7 @@
   * [Technology Stack][technology-stack]
   * [The Twelve Factor App][the-twelve-factor-app-methodology]
   * [Development Environment][development-environment]
-  * [Testing][testing]
+  * [Developmental Test & Evaluation][developmental-test-evaluation]
   * [Docker Swarm Deployment][docker-swarm-deployment]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
@@ -11,5 +11,5 @@
 [technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack
 [the-twelve-factor-app-methodology]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/The-Twelve-Factor-App-Methodology
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
-[testing]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Testing
+[developmental-test-evaluation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Developmental-Test-&-Evaluation
 [docker-swarm-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
