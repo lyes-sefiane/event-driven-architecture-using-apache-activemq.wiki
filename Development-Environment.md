@@ -26,7 +26,6 @@ Creating publisher-service  ... done
 
 ```
 http://localhost:8500
-
 ```
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/consul-v2.PNG" width="100%"/>
@@ -41,7 +40,6 @@ http://localhost:8161/admin/
 User : admin
 
 Password : admin
-
 ```
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-install.PNG" width="100%"/>
