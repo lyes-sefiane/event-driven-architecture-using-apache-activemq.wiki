@@ -29,8 +29,8 @@ http://localhost:8500
 
 ```
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/consul.PNG" width="100%"/>
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/consul-2.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/consul-v2.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/consul-2-v2.PNG" width="100%"/>
 </p>
 
 # ActiveMQ
