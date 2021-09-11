@@ -1,7 +1,7 @@
 **Table Of Contents**
 
 * [Configuration](#configuration)
-* [Postman](#postman)
+* [POST Request](#post-request)
 * [Case 1 : Message Delivery](#case-1--message-delivered--consumed-properly)
   * [Logs](#logs)
   * [Zipkin](#zipkin)
@@ -19,20 +19,17 @@
 * 3 instance : Subscriber Service
 
 
-# Postman
+# POST Request
 
 ```
-POST : localhost:8080/publisher/publish/virtual-topic
-
-Body
-{
-    "description": "description sample..."
-}
+ curl -X POST -H "Content-Type: application/json" \
+    -d '{"description": "description sample...."}' \
+    localhost:8080/publisher/publish/virtual-topic
 ```
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/usecase-1.PNG" width="100%"/>
-</p>
 
+```
+{"id":"4a85f640-0086-4055-ae94-9a285a4ba4b5","timestamp":"11-09-2021 23:56:58","description":"description sample...."}
+```
 # Case 1 : Message Delivered & Consumed Properly
 
 <p align="center">
