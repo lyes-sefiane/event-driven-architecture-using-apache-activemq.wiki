@@ -3,7 +3,7 @@
 <p> Each VM has a Docker engine 🐳 installed and are running on Hyper-V. </p>
 <p> The swarm cluster is created with those three VMs, and the following table shows the role of each VM in the swarm cluster.</p>
 
-Host Name| Status |
+VM name | Role|
 --- | --- |
 mitsuke |  Manager  |
 ice-tea | Worker-1 |
