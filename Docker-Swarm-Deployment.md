@@ -3,14 +3,15 @@
 <p> Each VM has a Docker engine 🐳 installed and are running on Hyper-V. </p>
 <p> The swarm cluster is created with those three VMs, and the following table shows the role of each VM in the swarm cluster.</p>
 
-VM name | Role|
---- | --- |
-mitsuke |  Manager  |
-ice-tea | Worker-1 |
-covid   | Worker-2 |
+VM name | Role| Host Name | IP |
+--- | --- | --- | --- |
+Mitsuke |  Manager  | mitsuke |  192.168.1.4
+IceTea | Worker-1 | ice-tea |  192.168.1.5
+Covid   | Worker-2 | covid |  192.168.1.6
 
+## Configuration
 
-## VM Configuration
+### VM
 
 Settings | Description |
 --- | --- |
@@ -19,8 +20,21 @@ Architecture | x86_64 |
 CPUs | 2 |
 Total Memory | 1.878GiB |
 
-## Docker Configuration
+### Docker
+
+* [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
 Settings | Description |
 --- | --- |
 Docker Engine |  version 20.10.8 |
+
+```
+TODO : add docker info 
+```
+
+
+# Manager Node & Swarm Cluster Initialization
+
+```
+docker swarm init --advertise-addr <manager node IP address>
+```
