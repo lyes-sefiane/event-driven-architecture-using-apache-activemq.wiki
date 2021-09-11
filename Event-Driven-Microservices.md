@@ -4,7 +4,7 @@ Welcome to the Publisher/Subscriber Microservices Sample wiki!
 
   * [Architecture][architecture]
   * [Technology Stack][technology-stack]
-  * [The Twelve Factor App Methodology][the-twelve-factor-app-methodology]
+  * [The Twelve Factor App][the-twelve-factor-app-methodology]
   * [Development Environment][development-environment]
   * [Testing][testing]
   * [Docker Swarm Deployment][docker-swarm-deployment]
