@@ -1,5 +1,6 @@
 **Table Of Contents**
 
+* [Configuration](#configuration)
 * [Postman](#postman)
 * [Case 1 : Message Delivery](#case-1--message-delivered--consumed-properly)
   * [Logs](#logs)
