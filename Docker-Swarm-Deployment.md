@@ -93,7 +93,9 @@ Server:
 ```
 
 
-# Manager Node Configuration & Swarm Cluster Initialization
+# Swarm Cluster Initialization
+
+## Mitsuke
 
 ```
 docker swarm init --advertise-addr 192.168.1.4
@@ -103,13 +105,19 @@ docker swarm init --advertise-addr 192.168.1.4
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/manager.PNG" width="100%"/>
 </p>
 
-# Worker Nodes Configuration to join the Swarm Cluster
+# Swarm Cluster Join
+
+## Worker Node(s)
 
 ```
 docker swarm join --token SWMTKN-1-3387hh4sl1c57tjbxy92ez2xikoda47z30io49clll38rvpl5h-e5eskq38p877fe45cc15vyfgf 192.168.1.4:2377
 ```
-
+### IceTea
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-1.PNG" width="150%"/>
+</p>
+
+### Covid
+<p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-2.PNG" width="150%"/>
 </p>
