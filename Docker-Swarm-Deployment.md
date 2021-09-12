@@ -14,9 +14,9 @@ Covid   | Worker-2 | covid |  192.168.1.6
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hyper-v-manager.PNG" width="100%"/>
 </p>
 
-## Configuration
+# Configuration
 
-### VM
+## VM
 
 Settings | Description |
 --- | --- |
@@ -25,7 +25,7 @@ Architecture | x86_64 |
 CPUs | 2 |
 Total Memory | 1.878GiB |
 
-### Docker
+## Docker
 
 * [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
@@ -93,31 +93,34 @@ Server:
 ```
 
 
-# Swarm Cluster Initialization
+# Swarm Cluster Configuration
 
-## Mitsuke
+## Initialization
+
+### Manager Node
 
 ```
 docker swarm init --advertise-addr 192.168.1.4
 ```
+#### Mitsuke
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/manager.PNG" width="100%"/>
 </p>
 
-# Swarm Cluster Join
+## Join
 
-## Worker Node(s)
+### Worker Node(s)
 
 ```
 docker swarm join --token SWMTKN-1-3387hh4sl1c57tjbxy92ez2xikoda47z30io49clll38rvpl5h-e5eskq38p877fe45cc15vyfgf 192.168.1.4:2377
 ```
-### IceTea
+#### IceTea
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-1.PNG" width="150%"/>
 </p>
 
-### Covid
+#### Covid
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-2.PNG" width="150%"/>
 </p>
