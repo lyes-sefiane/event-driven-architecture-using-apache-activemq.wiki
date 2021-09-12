@@ -200,4 +200,24 @@ Creating service stack_subscriber-service
 Creating service stack_visualizer
 Creating service stack_openzipkin-zipkin
 ```
+
+```
+$ docker stack ps stack
+ID             NAME                         IMAGE                                NODE      DESIRED STATE   CURRENT STATE            ERROR     PORTS
+yuxux1tcq2js   stack_apache-activemq.1      lsefiane/activemq:5.16.2-alpine      covid     Running         Running 9 minutes ago
+c86hnp165zwh   stack_gateway-service.1      lsefiane/gateway-service:latest      covid     Running         Running 9 minutes ago
+r1q3a6dxycz2   stack_hashicorp-consul.1     consul:latest                        mitsuke   Running         Running 11 minutes ago
+7gx3zdvlf6gb   stack_openzipkin-zipkin.1    openzipkin/zipkin:latest             mitsuke   Running         Running 10 minutes ago
+r18gbm1ikjm8   stack_publisher-service.1    lsefiane/publisher-service:latest    covid     Running         Running 8 minutes ago
+uzdvv4gkjy6o   stack_publisher-service.2    lsefiane/publisher-service:latest    ice-tea   Running         Running 9 minutes ago
+bk2ieyqobs56   stack_subscriber-service.1   lsefiane/subscriber-service:latest   ice-tea   Running         Running 9 minutes ago
+7eno2x2s2dgz   stack_subscriber-service.2   lsefiane/subscriber-service:latest   covid     Running         Running 8 minutes ago
+xepfy6595qcj   stack_subscriber-service.3   lsefiane/subscriber-service:latest   ice-tea   Running         Running 9 minutes ago
+h7gjkc1hbvpk   stack_visualizer.1           bretfisher/visualizer:latest         mitsuke   Running         Running 11 minutes ago
+
+```
+
 # Docker Swarm Visualization
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-swarm-visualizer.PNG" width="150%"/>
+</p>
