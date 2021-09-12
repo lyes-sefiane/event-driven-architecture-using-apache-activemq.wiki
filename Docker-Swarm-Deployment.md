@@ -146,7 +146,13 @@ docker swarm join --token SWMTKN-1-3387hh4sl1c57tjbxy92ez2xikoda47z30io49clll38r
 ## Verification
 
 ```
-docker node ls
+$ docker node ls
+
+ID                            HOSTNAME   STATUS    AVAILABILITY   MANAGER STATUS   ENGINE VERSION
+24h4c7tto9zwevgr1pwulchxd     covid      Ready     Active                          20.10.8
+lynuv8m3ek02wagogfpcewyy2     ice-tea    Ready     Active                          20.10.8
+yup25xu11jmizujl0sg1rpw68 *   mitsuke    Ready     Active         Leader           20.10.8
+
 ```
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-node-ls.PNG" width="150%"/>
