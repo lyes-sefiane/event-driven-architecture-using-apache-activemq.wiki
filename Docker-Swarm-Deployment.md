@@ -163,7 +163,7 @@ yup25xu11jmizujl0sg1rpw68 *   mitsuke    Ready     Active         Leader        
 ## Docker Hub Repositories
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-hub-repositors.PNG" width="150%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-hub-repositories.PNG" width="150%"/>
 </p>
 
 
