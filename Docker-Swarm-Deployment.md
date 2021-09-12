@@ -214,6 +214,18 @@ h7gjkc1hbvpk   stack_visualizer.1           bretfisher/visualizer:latest        
 
 ```
 
+## POST Request
+
+```
+ curl -X POST -H "Content-Type: application/json" \
+    -d '{"description": "description sample...."}' \
+    192.168.1.4:8080/publisher/publish/virtual-topic
+```
+
+```
+{"id":"16f929d6-d3ba-4368-bad9-1c1c4f0a2f37","timestamp":"12-09-2021 17:55:45","description":"description sample...."}
+```
+
 # Docker Swarm Visualization
 
 ```
