@@ -189,6 +189,15 @@ echo "admin" | docker secret create activemq_password -
 
 ## Stack Deployment
 ```
-docker stack deploy -c docker-stack.yml stack
+$ docker stack deploy -c docker-stack.yml stack
+
+Creating network stack_miniSwarm
+Creating service stack_apache-activemq
+Creating service stack_hashicorp-consul
+Creating service stack_gateway-service
+Creating service stack_publisher-service
+Creating service stack_subscriber-service
+Creating service stack_visualizer
+Creating service stack_openzipkin-zipkin
 ```
 # Docker Swarm Visualization
