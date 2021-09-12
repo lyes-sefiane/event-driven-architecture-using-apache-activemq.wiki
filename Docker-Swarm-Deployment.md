@@ -8,6 +8,11 @@
 * [Swarm Cluster Configuration](#swarm-cluster-configuration)
   * [Initialization](#initialization)
   * [join](#join)
+  * [Docker Hub Repositories](#docker-hub-repositories)
+  * [Environment Variables and Secrets ](#environment-variables-and-secrets )
+  * [Stack Deployment](#stack-deployment)
+* [Docker Swarm Visualization](#docker-swarm-visualization)
+
 
 # Objective
 <p> The objective is to configure three VMs, named “Mitsuke” 😸, “IceTea” 🍹 and <a href="https://emoji.gg/emoji/2173_spray"><img src="https://emoji.gg/assets/emoji/2173_spray.png" width="30px" height="30px" alt="spray"></a> 🦠 “Covid” 😷 💉 .</p>
@@ -135,3 +140,11 @@ docker swarm join --token SWMTKN-1-3387hh4sl1c57tjbxy92ez2xikoda47z30io49clll38r
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-2.PNG" width="150%"/>
 </p>
+
+## Docker Hub Repositories
+
+## Environment Variables and Secrets 
+
+## Stack Deployment
+
+# Docker Swarm Visualization
