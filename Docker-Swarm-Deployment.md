@@ -154,9 +154,6 @@ lynuv8m3ek02wagogfpcewyy2     ice-tea    Ready     Active                       
 yup25xu11jmizujl0sg1rpw68 *   mitsuke    Ready     Active         Leader           20.10.8
 
 ```
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-node-ls.PNG" width="150%"/>
-</p>
 
 # Deployment
 
