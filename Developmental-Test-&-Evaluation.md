@@ -2,10 +2,10 @@
 
 * [Configuration](#configuration)
 * [POST Request](#post-request)
-* [Case 1 : Message Delivery](#case-1--message-delivered--consumed-properly)
+* [Case 1 : Message Delivery](#case-1--message-delivery)
   * [Logs](#logs)
   * [Zipkin](#zipkin)
-* [Case 2 : Dead Letter Queue](#case-2--message-delivered-properly--an-exception-occurred-while-consuming-it)
+* [Case 2 : Dead Letter Queue](#case-2--dead-letter-queue)
   * [Logs](#logs-1)
   * [Zipkin](#zipkin-1)
 
@@ -30,7 +30,7 @@
 ```
 {"id":"4a85f640-0086-4055-ae94-9a285a4ba4b5","timestamp":"11-09-2021 23:56:58","description":"description sample...."}
 ```
-# Case 1 : Message Delivered & Consumed Properly
+# Case 1 : Message Delivery
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/activemq-v-topic-1.PNG" width="100%"/>
@@ -51,7 +51,7 @@ subscriber-service_2  | INFO [subscriber-service,60e31cb29f11360497323595e099d30
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/zipkin-test-1-1.PNG" width="100%"/>
 </p>
 
-# Case 2 : Message Delivered Properly & An Exception Occurred While Consuming it
+# Case 2 : Dead Letter Queue
 
 * 06 Re-delivery attempts before moving the message to the dead-letter queue.
 
