@@ -8,6 +8,8 @@
 * [Swarm Cluster Configuration](#swarm-cluster-configuration)
   * [Initialization](#initialization)
   * [Join](#join)
+  * [Verification](#verification)
+* [Deployment](#deployment)
   * [Docker Hub Repositories](#docker-hub-repositories)
   * [Environment Variables and Secrets ](#environment-variables-and-secrets )
   * [Stack Deployment](#stack-deployment)
@@ -141,9 +143,38 @@ docker swarm join --token SWMTKN-1-3387hh4sl1c57tjbxy92ez2xikoda47z30io49clll38r
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-2.PNG" width="150%"/>
 </p>
 
+## Verification
+
+```
+docker node ls
+```
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-2.PNG" width="150%"/>
+</p>
+
+# Deployment
+
 ## Docker Hub Repositories
 
 ## Environment Variables and Secrets 
+
+### Environment Variables
+
+```
+export SPRING_ACTIVEMQ_BROKER_URL=tcp://apache-activemq:61616 \
+export SPRING_JMS_LISTENER_AUTO_STARTUP=true \
+export SPRING_CLOUD_CONSUL_ENABLED=true \
+export SPRING_CLOUD_GATEWAY_DISCOVERY_LOCATOR_ENABLED=true \
+export SPRING_CLOUD_CONSUL_HOST=http://hashicorp-consul \
+export SPRING_CLOUD_CONSUL_PORT=8500 \
+export SPRING_ZIPKIN_ENABLED=true \
+export SPRING_ZIPKIN_BASE_URL=http://openzipkin-zipkin:9411
+```
+### Secrets Creation
+```
+echo "admin" | docker secret create activemq_user -
+echo "admin" | docker secret create activemq_password -
+```
 
 ## Stack Deployment
 
