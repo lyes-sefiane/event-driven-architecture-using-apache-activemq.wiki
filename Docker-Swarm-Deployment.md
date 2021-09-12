@@ -9,6 +9,11 @@ Mitsuke |  Manager  | mitsuke |  192.168.1.4
 IceTea | Worker-1 | ice-tea |  192.168.1.5
 Covid   | Worker-2 | covid |  192.168.1.6
 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hyper-v-manager.PNG" width="100%"/>
+</p>
+
 ## Configuration
 
 ### VM
