@@ -149,12 +149,17 @@ docker swarm join --token SWMTKN-1-3387hh4sl1c57tjbxy92ez2xikoda47z30io49clll38r
 docker node ls
 ```
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/worker-2.PNG" width="150%"/>
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-node-ls.PNG" width="150%"/>
 </p>
 
 # Deployment
 
 ## Docker Hub Repositories
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-hub-repositors.PNG" width="150%"/>
+</p>
+
 
 ## Environment Variables and Secrets 
 
@@ -177,5 +182,7 @@ echo "admin" | docker secret create activemq_password -
 ```
 
 ## Stack Deployment
-
+```
+docker stack deploy -c docker-stack.yml stack
+```
 # Docker Swarm Visualization
