@@ -215,6 +215,10 @@ h7gjkc1hbvpk   stack_visualizer.1           bretfisher/visualizer:latest        
 ```
 
 # Docker Swarm Visualization
+
+```
+http://192.168.1.4:5000/
+```
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/docker-swarm-visualizer.PNG" width="150%"/>
 </p>
