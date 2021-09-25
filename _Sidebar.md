@@ -4,7 +4,7 @@
   * [The Twelve Factor App][the-twelve-factor-app-methodology]
   * [Development Environment][development-environment]
   * [Developmental Test & Evaluation][developmental-test-evaluation]
-  * [Orchestration][orchestration]
+  * [Deployment][deployment]
       * [Docker Swarm][docker-swarm]
       * [Kubernetes][kubernetes]
 
@@ -14,6 +14,6 @@
 [the-twelve-factor-app-methodology]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/The-Twelve-Factor-App-Methodology
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [developmental-test-evaluation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Developmental-Test-&-Evaluation
-[orchestration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Orchestration
+[deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Deployment
 [docker-swarm]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm
 [kubernetes]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes
