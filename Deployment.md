@@ -34,7 +34,7 @@ Architecture | x86_64 |
 CPUs | 2 |
 Total Memory | 1.878GiB |
 
-# Docker
+# Docker Installation 
 
 * [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
