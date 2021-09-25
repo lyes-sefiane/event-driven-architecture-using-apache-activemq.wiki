@@ -3,8 +3,7 @@
 
 
 * [VMs Configuration](#vms-configuration)
-  * [VM Settings](#vm-settings)
-  * [Docker](#docker)
+* [Docker Installation](#docker)
 * [Deployment](#deployment)
   * [Docker Swarm](#docker-swarm)
   * [Kubernetes](#kubernetes)
@@ -26,7 +25,7 @@ Covid   | Worker-2 | covid |  192.168.1.6
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hyper-v-manager.PNG" width="100%"/>
 </p>
 
-## VM Settings
+## Settings
 
 Settings | Description |
 --- | --- |
@@ -35,7 +34,7 @@ Architecture | x86_64 |
 CPUs | 2 |
 Total Memory | 1.878GiB |
 
-## Docker
+# Docker
 
 * [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
