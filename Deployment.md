@@ -2,15 +2,15 @@
 **Table Of Contents**
 
 
-* [Configuration](#configuration)
-  * [VM](#vm)
+* [VMs Configuration](#vms-configuration)
+  * [VM Settings](#vm-settings)
   * [Docker](#docker)
 * [Deployment](#deployment)
   * [Docker Swarm](#docker-swarm)
   * [Kubernetes](#kubernetes)
 
 
-# Configuration
+# VMs Configuration
 <p> The objective is to configure three VMs, named “Mitsuke” 😸, “IceTea” 🍹 and <a href="https://emoji.gg/emoji/2173_spray"><img src="https://emoji.gg/assets/emoji/2173_spray.png" width="30px" height="30px" alt="spray"></a> 🦠 “Covid” 😷 💉 .</p>
 <p> Each VM has a Docker engine 🐳 installed and are running on Hyper-V. </p>
 <p> The cluster is created with those three VMs, and the following table shows the role of each VM.</p>
@@ -26,7 +26,7 @@ Covid   | Worker-2 | covid |  192.168.1.6
 <img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/hyper-v-manager.PNG" width="100%"/>
 </p>
 
-## VM
+## VM Settings
 
 Settings | Description |
 --- | --- |
