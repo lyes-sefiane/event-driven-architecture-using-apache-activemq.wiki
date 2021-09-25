@@ -7,6 +7,7 @@ Welcome to the publisher-subscriber-microservices wiki!
   * [Development Environment][development-environment]
   * [Developmental Test & Evaluation][developmental-test-evaluation]
   * [Docker Swarm Deployment][docker-swarm-deployment]
+  * [Kubernetes Deployment][kubernetes-deployment]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
 [architecture]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture
@@ -15,3 +16,4 @@ Welcome to the publisher-subscriber-microservices wiki!
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [developmental-test-evaluation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Developmental-Test-&-Evaluation
 [docker-swarm-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
+[kubernetes-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes-Deployment
