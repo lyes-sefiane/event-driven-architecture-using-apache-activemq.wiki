@@ -17,5 +17,5 @@ Welcome to the publisher-subscriber-microservices wiki!
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [developmental-test-evaluation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Developmental-Test-&-Evaluation
 [orchestration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Orchestration
-[docker-swarm]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
-[kubernetes]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes-Deployment
+[docker-swarm]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm
+[kubernetes]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes
