@@ -13,7 +13,7 @@
 # Objective
 <p> The objective is to configure three VMs, named “Mitsuke” 😸, “IceTea” 🍹 and <a href="https://emoji.gg/emoji/2173_spray"><img src="https://emoji.gg/assets/emoji/2173_spray.png" width="30px" height="30px" alt="spray"></a> 🦠 “Covid” 😷 💉 .</p>
 <p> Each VM has a Docker engine 🐳 installed and are running on Hyper-V. </p>
-<p> The swarm cluster is created with those three VMs, and the following table shows the role of each VM in the swarm cluster.</p>
+<p> The cluster is created with those three VMs, and the following table shows the role of each VM.</p>
 
 VM name | Role| Host Name | IP |
 --- | --- | --- | --- |
