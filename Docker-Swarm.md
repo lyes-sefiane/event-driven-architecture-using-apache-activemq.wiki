@@ -16,7 +16,7 @@
 
   * [Configuration][configuration]
 
-[configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Orchestration
+[configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Deployment
 
 # Swarm Cluster Configuration
 
