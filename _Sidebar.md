@@ -5,8 +5,8 @@
   * [Development Environment][development-environment]
   * [Developmental Test & Evaluation][developmental-test-evaluation]
   * [Orchestration][orchestration]
-      * [Docker Swarm Deployment][docker-swarm-deployment]
-      * [Kubernetes Deployment][kubernetes-deployment]
+      * [Docker Swarm][docker-swarm]
+      * [Kubernetes][kubernetes]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
 [architecture]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture
@@ -15,5 +15,5 @@
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [developmental-test-evaluation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Developmental-Test-&-Evaluation
 [orchestration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Orchestration
-[docker-swarm-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
-[kubernetes-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes-Deployment
+[docker-swarm]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
+[kubernetes]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes-Deployment
