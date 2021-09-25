@@ -5,6 +5,9 @@
 * [Configuration](#configuration)
   * [VM](#vm)
   * [Docker](#docker)
+* [Deployment](#deployment)
+  * [Docker Swarm](#docker-swarm)
+  * [Kubernetes](#kubernetes)
 
 
 # Objective
