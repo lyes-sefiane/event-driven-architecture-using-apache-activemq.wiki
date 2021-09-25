@@ -1,7 +1,7 @@
 
 **Table Of Contents**
 
-* [Configuration](#configuration)
+* [VMs Configuration](#vms-configuration)
 * [Swarm Cluster Configuration](#swarm-cluster-configuration)
   * [Initialization](#initialization)
   * [Join](#join)
@@ -12,11 +12,11 @@
   * [Stack Deployment](#stack-deployment)
 * [Docker Swarm Visualization](#docker-swarm-visualization)
 
-# Configuration
+# VMs Configuration
 
-  * [Configuration][configuration]
+  * [VMs configuration][vms-configuration]
 
-[configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Deployment
+[vms-configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Deployment#vms-configuration
 
 # Swarm Cluster Configuration
 
