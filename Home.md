@@ -6,7 +6,9 @@ Welcome to the publisher-subscriber-microservices wiki!
   * [The Twelve Factor App][the-twelve-factor-app-methodology]
   * [Development Environment][development-environment]
   * [Developmental Test & Evaluation][developmental-test-evaluation]
-  * [Docker Swarm Deployment][docker-swarm-deployment]
+  * [Deployment][deployment]
+      * [Docker Swarm][docker-swarm]
+      * [Kubernetes][kubernetes]
 
 [home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
 [architecture]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture
@@ -14,4 +16,6 @@ Welcome to the publisher-subscriber-microservices wiki!
 [the-twelve-factor-app-methodology]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/The-Twelve-Factor-App-Methodology
 [development-environment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Development-Environment
 [developmental-test-evaluation]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Developmental-Test-&-Evaluation
-[docker-swarm-deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm-Deployment
+[deployment]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Deployment
+[docker-swarm]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm
+[kubernetes]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes
