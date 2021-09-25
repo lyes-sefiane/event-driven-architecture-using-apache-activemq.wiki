@@ -3,7 +3,7 @@
 
 
 * [VMs Configuration](#vms-configuration)
-* [Docker Installation](#docker)
+* [Docker Installation](#docker-installation)
 * [Deployment](#deployment)
   * [Docker Swarm](#docker-swarm)
   * [Kubernetes](#kubernetes)
