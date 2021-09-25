@@ -103,3 +103,16 @@ Server:
   127.0.0.0/8
  Live Restore Enabled: false 
 ```
+
+# Deployment
+## Docker Swarm
+
+* [Docker Swarm][docker-swarm]
+
+[docker-swarm]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Docker-Swarm
+
+## Kubernetes
+
+* [Kubernetes][kubernetes]
+
+[kubernetes]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Kubernetes
