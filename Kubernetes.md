@@ -129,6 +129,25 @@ data:
       addresses:
       - 192.168.1.240-192.168.1.254
 ```
+
+```
+$ kubectl get all -n metallb-system -o wide
+NAME                              READY   STATUS    RESTARTS       AGE     IP             NODE      NOMINATED NODE   READINESS GATES
+pod/controller-6b78bff7d9-wlf44   1/1     Running   2 (15h ago)    40h     172.16.38.93   covid     <none>           <none>
+pod/speaker-5k6f7                 1/1     Running   11 (15h ago)   3d23h   192.168.1.6    covid     <none>           <none>
+pod/speaker-95vdh                 1/1     Running   13 (15h ago)   3d23h   192.168.1.4    mitsuke   <none>           <none>
+pod/speaker-wz2fj                 1/1     Running   12 (15h ago)   3d23h   192.168.1.5    ice-tea   <none>           <none>
+
+NAME                     DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR            AGE     CONTAINERS   IMAGES                            SELECTOR
+daemonset.apps/speaker   3         3         3       3            3           kubernetes.io/os=linux   3d23h   speaker      quay.io/metallb/speaker:v0.10.2   app=metallb,component=speaker
+
+NAME                         READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS   IMAGES                               SELECTOR
+deployment.apps/controller   1/1     1            1           3d23h   controller   quay.io/metallb/controller:v0.10.2   app=metallb,component=controller
+
+NAME                                    DESIRED   CURRENT   READY   AGE     CONTAINERS   IMAGES                               SELECTOR
+replicaset.apps/controller-6b78bff7d9   1         1         1       3d23h   controller   quay.io/metallb/controller:v0.10.2   app=metallb,component=controller,pod-template-hash=6b78bff7d9
+
+```
 ## Kubernetes Ingress Ingix
 
 * [kubernetes/ingress-nginx](https://github.com/kubernetes/ingress-nginx/blob/main/docs/deploy/index.md)
