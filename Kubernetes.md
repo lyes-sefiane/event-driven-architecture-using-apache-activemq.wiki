@@ -391,7 +391,7 @@ Starting to serve on [::]:8001
 http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/workloads?namespace=_all
 ```
 
-* Signin
+* Sign in
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/kubernetes-token-verification.PNG" width="100%"/>
