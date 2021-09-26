@@ -8,11 +8,11 @@
   * [Join](#join)
   * [Verification](#verification)
 * [Deployment](#deployment)
-  * [calico](#calico)
+  * [Calico](#calico)
   * [MetalLB](#metallb)
       * [Instalaltion](#installation)
       * [Configuration](#configuration)
-  * [Kubernetes Ingress Ingix](#kubernetes-ingress-inginx)
+  * [Kubernetes Ingress Ingix](#kubernetes-ingress-ingix)
   * [Kubernetes Dashboard](#kubernetes-dashboard)
   * [Publisher/Subscriber](#publisher-subscriber)
 
@@ -130,6 +130,8 @@ data:
       - 192.168.1.240-192.168.1.254
 ```
 ## Kubernetes Ingress Ingix
+
+* [kubernetes/ingress-nginx](https://github.com/kubernetes/ingress-nginx/blob/main/docs/deploy/index.md)
 
 ## Kubernetes Dashboard
 
