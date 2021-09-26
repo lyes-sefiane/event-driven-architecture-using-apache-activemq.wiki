@@ -12,7 +12,8 @@
   * [MetalLB](#metallb)
       * [Instalaltion](#installation)
       * [Configuration](#configuration)
-  * [Kubernetes Ingress Ingix](#kubernetes-ingress-ingix)
+  * [Kubernetes Ingress ngix](#kubernetes-ingress-ngix)
+      * [Configuration and Installation Using Helm 3](#configuration-and-installation-using-helm-3)
   * [Kubernetes Dashboard](#kubernetes-dashboard)
   * [Publisher/Subscriber](#publisher-subscriber)
 
@@ -148,9 +149,73 @@ NAME                                    DESIRED   CURRENT   READY   AGE     CONT
 replicaset.apps/controller-6b78bff7d9   1         1         1       3d23h   controller   quay.io/metallb/controller:v0.10.2   app=metallb,component=controller,pod-template-hash=6b78bff7d9
 
 ```
-## Kubernetes Ingress Ingix
+## Kubernetes Ingress ngix
 
 * [kubernetes/ingress-nginx](https://github.com/kubernetes/ingress-nginx/blob/main/docs/deploy/index.md)
+
+### Configuration and Installation Using Helm 3
+
+```
+helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+
+helm repo update
+
+helm show values ingress-nginx/ingress-nginx > /tmp/ingress-nginx.yml
+
+vi /tmp/ingress-nginx.yml
+```
+
+* Host Network: true
+
+```
+  # Required for use with CNI based kubernetes installations (such as ones set up by kubeadm),
+  # since CNI and hostport don't mix yet. Can be deprecated once https://github.com/kubernetes/kubernetes/issues/23920
+  # is merged
+  hostNetwork: false
+```
+
+* Host Port Enabled: true
+
+```
+  ## Use host ports 80 and 443
+  ## Disabled by default
+  ##
+  hostPort:
+    enabled: false
+    ports:
+      http: 80
+      https: 443
+```
+
+* Kind: DaemonSet
+
+```
+  ## DaemonSet or Deployment
+  ##
+  kind: Deployment
+```
+
+* Install
+
+```
+kubectl create namespace ingress-nginx
+
+helm install my-ingress ingress-nginx/ingress-nginx -n ingress-nginx --values /tmp/ingress-nginx.yml
+```
+
+```
+$ kubectl get all -n ingress-nginx -o wide
+NAME                                            READY   STATUS    RESTARTS      AGE   IP            NODE      NOMINATED NODE   READINESS GATES
+pod/my-ingress-ingress-nginx-controller-cdtld   1/1     Running   1 (16h ago)   16h   192.168.1.5   ice-tea   <none>           <none>
+pod/my-ingress-ingress-nginx-controller-v5mzv   1/1     Running   1 (16h ago)   16h   192.168.1.6   covid     <none>           <none>
+
+NAME                                                    TYPE           CLUSTER-IP       EXTERNAL-IP     PORT(S)                      AGE     SELECTOR
+service/my-ingress-ingress-nginx-controller             LoadBalancer   10.101.25.246    192.168.1.240   80:31749/TCP,443:30044/TCP   2d19h   app.kubernetes.io/component=controller,app.kubernetes.io/instance=my-ingress,app.kubernetes.io/name=ingress-nginx
+service/my-ingress-ingress-nginx-controller-admission   ClusterIP      10.101.184.186   <none>          443/TCP                      2d19h   app.kubernetes.io/component=controller,app.kubernetes.io/instance=my-ingress,app.kubernetes.io/name=ingress-nginx
+
+NAME                                                 DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR            AGE     CONTAINERS   IMAGES                                                                                                               SELECTOR
+daemonset.apps/my-ingress-ingress-nginx-controller   2         2         2       2            2           kubernetes.io/os=linux   2d19h   controller   k8s.gcr.io/ingress-nginx/controller:v1.0.1@sha256:26bbd57f32bac3b30f90373005ef669aae324a4de4c19588a13ddba399c6664e   app.kubernetes.io/component=controller,app.kubernetes.io/instance=my-ingress,app.kubernetes.io/name=ingress-nginx
+```
 
 ## Kubernetes Dashboard
 
