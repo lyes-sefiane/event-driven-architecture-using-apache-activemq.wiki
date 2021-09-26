@@ -12,10 +12,11 @@
   * [MetalLB](#metallb)
       * [Instalaltion](#installation)
       * [Configuration](#configuration)
-  * [Kubernetes Ingress ngix](#kubernetes-ingress-ngix)
+  * [Kubernetes Ingress nginx](#kubernetes-ingress-nginx)
       * [Configuration and Installation Using Helm 3](#configuration-and-installation-using-helm-3)
   * [Kubernetes Dashboard](#kubernetes-dashboard)
-  * [Publisher/Subscriber Microservices](#publishersubscriber-microsertvices)
+  * [Publisher/Subscriber Microservices](#publishersubscriber-microservices)
+* [Kubernetes Dashboard Visualization](#kubernetes-dashboard-visualization)
 
 # Objective
 
@@ -149,7 +150,7 @@ NAME                                    DESIRED   CURRENT   READY   AGE     CONT
 replicaset.apps/controller-6b78bff7d9   1         1         1       3d23h   controller   quay.io/metallb/controller:v0.10.2   app=metallb,component=controller,pod-template-hash=6b78bff7d9
 
 ```
-## Kubernetes Ingress ngix
+## Kubernetes Ingress nginx
 
 * [kubernetes/ingress-nginx](https://github.com/kubernetes/ingress-nginx/blob/main/docs/deploy/index.md)
 
@@ -232,8 +233,8 @@ $ kubectl apply -f k8s/
 
 service/apache-activemq created
 deployment.apps/apache-activemq created
-configmap/config unchanged
-namespace/k8s unchanged
+configmap/config created
+namespace/k8s created
 service/openzipkin-zipkin created
 deployment.apps/openzipkin-zipkin created
 service/publisher-service created
