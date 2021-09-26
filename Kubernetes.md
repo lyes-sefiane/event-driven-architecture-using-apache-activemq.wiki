@@ -14,8 +14,8 @@
       * [Configuration](#configuration)
   * [Kubernetes Ingress ngix](#kubernetes-ingress-ngix)
       * [Configuration and Installation Using Helm 3](#configuration-and-installation-using-helm-3)
+  * [Publisher/Subscriber](#publishersubscriber)
   * [Kubernetes Dashboard](#kubernetes-dashboard)
-  * [Publisher/Subscriber](#publisher-subscriber)
 
 # Objective
 
@@ -217,6 +217,57 @@ NAME                                                 DESIRED   CURRENT   READY  
 daemonset.apps/my-ingress-ingress-nginx-controller   2         2         2       2            2           kubernetes.io/os=linux   2d19h   controller   k8s.gcr.io/ingress-nginx/controller:v1.0.1@sha256:26bbd57f32bac3b30f90373005ef669aae324a4de4c19588a13ddba399c6664e   app.kubernetes.io/component=controller,app.kubernetes.io/instance=my-ingress,app.kubernetes.io/name=ingress-nginx
 ```
 
+## Publisher/Subscriber
+
+```
+$ kubectl apply -f k8s/
+
+service/apache-activemq created
+deployment.apps/apache-activemq created
+configmap/config unchanged
+namespace/k8s unchanged
+service/openzipkin-zipkin created
+deployment.apps/openzipkin-zipkin created
+service/publisher-service created
+deployment.apps/publisher-service created
+configmap/publisher-subscriber-config created
+ingress.networking.k8s.io/publisher-subscriber-ingress created
+secret/secret created
+service/subscriber-service created
+deployment.apps/subscriber-service created
+```
+```
+$ kubectl get all -n k8s -o wide
+
+NAME                                      READY   STATUS    RESTARTS   AGE     IP               NODE      NOMINATED NODE   READINESS GATES
+pod/apache-activemq-7fcfdcc7f7-rkzmq      1/1     Running   0          2m39s   172.16.38.97     covid     <none>           <none>
+pod/openzipkin-zipkin-75c5c4f5b4-9k9rk    1/1     Running   0          2m39s   172.16.187.126   ice-tea   <none>           <none>
+pod/publisher-service-7dcd967b9d-6mdls    1/1     Running   0          2m39s   172.16.187.70    ice-tea   <none>           <none>
+pod/publisher-service-7dcd967b9d-tb77x    1/1     Running   0          2m39s   172.16.38.96     covid     <none>           <none>
+pod/publisher-service-7dcd967b9d-vh9wh    1/1     Running   0          2m39s   172.16.38.95     covid     <none>           <none>
+pod/subscriber-service-556b6c7cf6-9tnc5   1/1     Running   0          2m39s   172.16.187.73    ice-tea   <none>           <none>
+pod/subscriber-service-556b6c7cf6-d7lwg   1/1     Running   0          2m39s   172.16.187.71    ice-tea   <none>           <none>
+pod/subscriber-service-556b6c7cf6-qltg4   1/1     Running   0          2m39s   172.16.38.94     covid     <none>           <none>
+
+NAME                         TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)              AGE     SELECTOR
+service/apache-activemq      ClusterIP   10.110.179.217   <none>        8161/TCP,61616/TCP   2m40s   app=apache-activemq
+service/openzipkin-zipkin    ClusterIP   10.111.137.119   <none>        9411/TCP             2m39s   app=openzipkin-zipkin
+service/publisher-service    ClusterIP   10.96.66.134     <none>        8080/TCP             2m39s   app=publisher-service
+service/subscriber-service   ClusterIP   10.101.36.223    <none>        8080/TCP             2m39s   app=subscriber-service
+
+NAME                                 READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS          IMAGES                               SELECTOR
+deployment.apps/apache-activemq      1/1     1            1           2m39s   apache-activemq     lsefiane/activemq:5.16.2-alpine      app=apache-activemq
+deployment.apps/openzipkin-zipkin    1/1     1            1           2m39s   openzipkin-zipkin   openzipkin/zipkin:latest             app=openzipkin-zipkin
+deployment.apps/publisher-service    3/3     3            3           2m39s   publisher-service   lsefiane/publisher-service:latest    app=publisher-service
+deployment.apps/subscriber-service   3/3     3            3           2m39s   publisher-service   lsefiane/subscriber-service:latest   app=subscriber-service
+
+NAME                                            DESIRED   CURRENT   READY   AGE     CONTAINERS          IMAGES                               SELECTOR
+replicaset.apps/apache-activemq-7fcfdcc7f7      1         1         1       2m39s   apache-activemq     lsefiane/activemq:5.16.2-alpine      app=apache-activemq,pod-template-hash=7fcfdcc7f7
+replicaset.apps/openzipkin-zipkin-75c5c4f5b4    1         1         1       2m39s   openzipkin-zipkin   openzipkin/zipkin:latest             app=openzipkin-zipkin,pod-template-hash=75c5c4f5b4
+replicaset.apps/publisher-service-7dcd967b9d    3         3         3       2m39s   publisher-service   lsefiane/publisher-service:latest    app=publisher-service,pod-template-hash=7dcd967b9d
+replicaset.apps/subscriber-service-556b6c7cf6   3         3         3       2m39s   publisher-service   lsefiane/subscriber-service:latest   app=subscriber-service,pod-template-hash=556b6c7cf6
+```
+
 ## Kubernetes Dashboard
 
 * [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
@@ -224,4 +275,3 @@ daemonset.apps/my-ingress-ingress-nginx-controller   2         2         2      
 ```
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/aio/deploy/recommended.yaml
 ```
-## Publisher/Subscriber
