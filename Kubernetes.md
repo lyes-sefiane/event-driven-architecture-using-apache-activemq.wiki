@@ -17,6 +17,17 @@
   * [Kubernetes Dashboard](#kubernetes-dashboard)
   * [Publisher/Subscriber Microservices](#publishersubscriber-microservices)
 * [Kubernetes Dashboard Visualization](#kubernetes-dashboard-visualization)
+  * [Kubernetes Dashdoard Access](#kubernetes-dashboard-access)
+  * [Cluster Nodes](#cluster-nodes)
+  * [Workload Status](#workload-status)
+  * [Daemon Sets](#daemon-sets)
+  * [Deployments](#deployments)
+  * [Pods](#pods)
+  * [Replica Sets](#replica-sets)
+  * [Ingresses](#ingresses)
+  * [Services](#services)
+  * [Config Maps](#config-maps)
+  * [Secrets](#secrets)
 
 # Objective
 
@@ -46,7 +57,7 @@ kubeadm init
 #### Mitsuke
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/mitsuke-init.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/mitsuke-init.PNG" width="100%"/>
 </p>
 
 ## Join
@@ -60,14 +71,14 @@ kubeadm join 192.168.1.4:6443 --token vp8i2t.lzbba9edmkk6yb5t \
 #### Icetea
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/ice-tea-join.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/ice-tea-join.PNG" width="100%"/>
 </p>
 
 #### Covid
 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/covid-join.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/covid-join.PNG" width="100%"/>
 </p>
 
 ## Verification
@@ -288,6 +299,8 @@ curl -X POST -H "Content-Type: application/json" \
 ```
 # Kubernetes Dashboard Visualization
 
+## Kubernetes Dashboard Access
+
 * Mitsuke connection
  
 ```
@@ -379,5 +392,92 @@ http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 * Signin
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lsefiane/publisher-subscriber-microservices/images/kubernetes-token-verification.PNG" width="100%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/kubernetes-token-verification.PNG" width="100%"/>
+</p>
+
+## Cluster Nodes
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/cluster-nodes.PNG" width="100%"/>
+</p>
+
+## Workload Status
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/workload-status.PNG" width="100%"/>
+</p>
+
+## Daemon Sets
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/daemon-sets.PNG" width="100%"/>
+</p>
+
+## Deployments
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/deployments.PNG" width="100%"/>
+</p>
+
+
+## Pods
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/pods.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/pods-2.PNG" width="100%"/>
+</p>
+
+## Replica Sets
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/replica-sets.PNG" width="100%"/>
+</p>
+
+## Ingresses
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/ingress.PNG" width="100%"/>
+</p>
+
+
+## Services
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/services.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/services-2.PNG" width="100%"/>
+</p>
+
+## Config Maps
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/config-maps.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/config-maps-2.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/config-maps-3.PNG" width="100%"/>
+</p>
+
+
+## Secrets
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/secrets.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/secrets-2.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/secrets-3.PNG" width="100%"/>
 </p>
