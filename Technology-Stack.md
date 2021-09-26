@@ -74,7 +74,7 @@ _These features work together to provide you with a tool that allows you to set 
 # Docker Swarm
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/docker-swarm.png" width="40%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/docker-swarm.png" width="30%"/>
 </p>
 
 "_Container orchestration tool native to Docker that enables applications to run seamlessly across multiple nodes that share the same containers_" [[13]](https://docs.docker.com/engine/swarm/), [[14]](https://www.bmc.com/blogs/kubernetes-vs-docker-swarm/)
