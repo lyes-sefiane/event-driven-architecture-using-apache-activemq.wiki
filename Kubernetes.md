@@ -1,4 +1,3 @@
-![Image](https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/kubernetes.PNG)
 
 Table Of Contents
 
