@@ -350,6 +350,7 @@ ttl-controller-token-zpx75                       kubernetes.io/service-account-t
 
 ```
 $ kubectl describe secret kubernetes-dashboard-admin-sa-token-kbwq2 -n kube-system
+
 Name:         kubernetes-dashboard-admin-sa-token-kbwq2
 Namespace:    kube-system
 Labels:       <none>
