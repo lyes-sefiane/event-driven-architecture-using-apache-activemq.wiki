@@ -4,7 +4,7 @@
   * [Join](#join)
   * [Verification](#verification)
 * [Deployment](#deployment)
-  * [Kubernetes Dashboard](#kubernetes-dashboard-inginx)
+  * [Kubernetes Dashboard](#kubernetes-dashboard)
   * [MetalLB](#metallb)
   * [Kubernetes Ingress Ingix](#kubernetes-ingress-inginx)
   * [Publisher/Subscriber](#publisher-subscriber)
@@ -65,6 +65,16 @@ NAME      STATUS   ROLES                  AGE    VERSION   INTERNAL-IP   EXTERNA
 covid     Ready    <none>                 4d6h   v1.22.2   192.168.1.6   <none>        Ubuntu 20.04.3 LTS   5.4.0-86-generic   docker://20.10.8
 ice-tea   Ready    <none>                 4d6h   v1.22.2   192.168.1.5   <none>        Ubuntu 20.04.3 LTS   5.4.0-86-generic   docker://20.10.8
 mitsuke   Ready    control-plane,master   4d6h   v1.22.2   192.168.1.4   <none>        Ubuntu 20.04.3 LTS   5.4.0-86-generic   docker://20.10.8
+```
+# Deployment
 
+## Kubernetes Dashboard
+
+* [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
 
 ```
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/aio/deploy/recommended.yaml
+```
+## MetalLB
+
+* [Preparation and Installation by manifest](https://metallb.universe.tf/installation/)
