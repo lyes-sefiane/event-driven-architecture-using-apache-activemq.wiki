@@ -239,6 +239,8 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/a
 
 ## Publisher/Subscriber Microservices
 
+* [publisher-subscriber-microservices/k8s/](https://github.com/lyes-s/publisher-subscriber-microservices/tree/master/k8s)
+
 ```
 $ kubectl apply -f k8s/
 
