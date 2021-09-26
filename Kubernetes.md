@@ -10,6 +10,8 @@
 * [Deployment](#deployment)
   * [Kubernetes Dashboard](#kubernetes-dashboard)
   * [MetalLB](#metallb)
+      * [Instalaltion](#installation)
+      * [Configuration](#configuration)
   * [Kubernetes Ingress Ingix](#kubernetes-ingress-inginx)
   * [Publisher/Subscriber](#publisher-subscriber)
 
@@ -94,3 +96,19 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/a
 
 * [Layer 2 configuration](https://metallb.universe.tf/configuration/#layer-2-configuration)
 
+* [Publisher Subscriber : k8s/metallb-configmap.yaml](https://github.com/lyes-s/publisher-subscriber-microservices/blob/master/k8s/metallb-configmap.yaml)
+
+```
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  namespace: metallb-system
+  name: config
+data:
+  config: |
+    address-pools:
+    - name: default
+      protocol: layer2
+      addresses:
+      - 192.168.1.240-192.168.1.254
+```
