@@ -413,10 +413,18 @@ http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/daemon-sets.PNG" width="100%"/>
 </p>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/daemon-sets-2.PNG" width="100%"/>
+</p>
+
 ## Deployments
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/deployments.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/deployments-2.PNG" width="100%"/>
 </p>
 
 
@@ -430,10 +438,18 @@ http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/pods-2.PNG" width="100%"/>
 </p>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/pods-3.PNG" width="100%"/>
+</p>
+
 ## Replica Sets
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/replica-sets.PNG" width="100%"/>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/replica-sets-2.PNG" width="100%"/>
 </p>
 
 ## Ingresses
