@@ -86,4 +86,11 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/a
 ```
 ## MetalLB
 
+### Installation
+
 * [Preparation and Installation by manifest](https://metallb.universe.tf/installation/)
+
+### Configuration
+
+* [Layer 2 configuration](https://metallb.universe.tf/configuration/#layer-2-configuration)
+
