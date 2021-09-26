@@ -145,6 +145,7 @@ data:
 
 ```
 $ kubectl get all -n metallb-system -o wide
+
 NAME                              READY   STATUS    RESTARTS       AGE     IP             NODE      NOMINATED NODE   READINESS GATES
 pod/controller-6b78bff7d9-wlf44   1/1     Running   2 (15h ago)    40h     172.16.38.93   covid     <none>           <none>
 pod/speaker-5k6f7                 1/1     Running   11 (15h ago)   3d23h   192.168.1.6    covid     <none>           <none>
