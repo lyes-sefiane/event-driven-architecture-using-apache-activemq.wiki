@@ -1,5 +1,13 @@
-
-
+* [VMs Configuration](#vms-configuration)
+* [Kubernetes Cluster with Kubeadm](#kubernetes-cluster-with-kubeadm)
+  * [Initialization](#initialization)
+  * [Join](#join)
+  * [Verification](#verification)
+* [Deployment](#deployment)
+  * [Kubernetes Dashboard](#kubernetes-dashboard-inginx)
+  * [MetalLB](#metallb)
+  * [Kubernetes Ingress Ingix](#kubernetes-ingress-inginx)
+  * [Publisher/Subscriber](#publisher-subscriber)
 
 # VMs Configuration
 
