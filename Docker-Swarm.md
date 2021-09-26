@@ -1,4 +1,3 @@
-
 **Table Of Contents**
 
 * [VMs Configuration](#vms-configuration)
