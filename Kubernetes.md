@@ -1,6 +1,7 @@
 
 **Table Of Contents**
 
+* [Pub/Sub Microservices Deployment](#pubsub-microservices-deployment)
 * [VMs Configuration](#vms-configuration)
 * [Kubernetes Cluster with Kubeadm](#kubernetes-cluster-with-kubeadm)
   * [Initialization](#initialization)
@@ -12,6 +13,10 @@
   * [Kubernetes Ingress Ingix](#kubernetes-ingress-inginx)
   * [Publisher/Subscriber](#publisher-subscriber)
 
+# Pub/Sub Microservices Deployment
+
+[[images/kubernetes-cluster.PNG]]
+[[images/kubernetes-deployment.PNG]]
 
 # VMs Configuration
 
