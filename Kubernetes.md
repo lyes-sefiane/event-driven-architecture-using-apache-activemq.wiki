@@ -1,5 +1,5 @@
 
-Table Of Contents
+**Table Of Contents**
 
 * [VMs Configuration](#vms-configuration)
 * [Kubernetes Cluster with Kubeadm](#kubernetes-cluster-with-kubeadm)
