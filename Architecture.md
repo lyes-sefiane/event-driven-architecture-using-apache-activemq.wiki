@@ -1,7 +1,3 @@
-# Pub/Sub Microservices Architecture
-
-[[images/PubSub Microservices Architecture.PNG]]
-
 # Publisher Service Class Diagram
 
 [[images/publisher-service-uml.PNG]]
