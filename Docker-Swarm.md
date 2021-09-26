@@ -1,6 +1,6 @@
 **Table Of Contents**
 
-* [Pub/Sub Microservices Deployment](#pubsub-microservices-deployment)
+* [Objective](#objective)
 * [VMs Configuration](#vms-configuration)
 * [Swarm Cluster Configuration](#swarm-cluster-configuration)
   * [Initialization](#initialization)
@@ -12,7 +12,7 @@
   * [Stack Deployment](#stack-deployment)
 * [Docker Swarm Visualization](#docker-swarm-visualization)
 
-# Pub/Sub Microservices Deployment
+# Objective
 
 [[images/Orchestration-Swarm.PNG]]
 
