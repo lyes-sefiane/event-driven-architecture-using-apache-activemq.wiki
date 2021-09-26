@@ -366,4 +366,11 @@ token:      eyJhbGciOiJSUzI1NiIsImtpZCI6InRQTDRqcTlFNVlIa2xqa3M1STBFTHpFWTlYcXRK
 ```
 
 ```
+$ kubectl proxy --address 0.0.0.0
+
+Starting to serve on [::]:8001
+```
+* Open Browser
+```
+http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/workloads?namespace=_all
 ```
