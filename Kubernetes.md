@@ -14,8 +14,8 @@
       * [Configuration](#configuration)
   * [Kubernetes Ingress ngix](#kubernetes-ingress-ngix)
       * [Configuration and Installation Using Helm 3](#configuration-and-installation-using-helm-3)
-  * [Publisher/Subscriber](#publishersubscriber)
   * [Kubernetes Dashboard](#kubernetes-dashboard)
+  * [Publisher/Subscriber Microservices](#publishersubscriber-microsertvices)
 
 # Objective
 
@@ -217,7 +217,15 @@ NAME                                                 DESIRED   CURRENT   READY  
 daemonset.apps/my-ingress-ingress-nginx-controller   2         2         2       2            2           kubernetes.io/os=linux   2d19h   controller   k8s.gcr.io/ingress-nginx/controller:v1.0.1@sha256:26bbd57f32bac3b30f90373005ef669aae324a4de4c19588a13ddba399c6664e   app.kubernetes.io/component=controller,app.kubernetes.io/instance=my-ingress,app.kubernetes.io/name=ingress-nginx
 ```
 
-## Publisher/Subscriber
+## Kubernetes Dashboard
+
+* [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
+
+```
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/aio/deploy/recommended.yaml
+```
+
+## Publisher/Subscriber Microservices
 
 ```
 $ kubectl apply -f k8s/
@@ -267,11 +275,13 @@ replicaset.apps/openzipkin-zipkin-75c5c4f5b4    1         1         1       2m39
 replicaset.apps/publisher-service-7dcd967b9d    3         3         3       2m39s   publisher-service   lsefiane/publisher-service:latest    app=publisher-service,pod-template-hash=7dcd967b9d
 replicaset.apps/subscriber-service-556b6c7cf6   3         3         3       2m39s   publisher-service   lsefiane/subscriber-service:latest   app=subscriber-service,pod-template-hash=556b6c7cf6
 ```
-
-## Kubernetes Dashboard
-
-* [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
+### POST Request
 
 ```
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/aio/deploy/recommended.yaml
+curl -X POST -H "Content-Type: application/json" \
+    -d '{"description": "description sample...."}' \
+    http://publisher-subscriber.com/publisher/publish/virtual-topic
+```
+```
+{"id":"41c6e9ef-b82f-4646-b032-3b66c83f3050","timestamp":"26-09-2021 17:25:45","description":"description sample...."}
 ```
