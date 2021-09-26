@@ -8,11 +8,12 @@
   * [Join](#join)
   * [Verification](#verification)
 * [Deployment](#deployment)
-  * [Kubernetes Dashboard](#kubernetes-dashboard)
+  * [calico](#calico)
   * [MetalLB](#metallb)
       * [Instalaltion](#installation)
       * [Configuration](#configuration)
   * [Kubernetes Ingress Ingix](#kubernetes-ingress-inginx)
+  * [Kubernetes Dashboard](#kubernetes-dashboard)
   * [Publisher/Subscriber](#publisher-subscriber)
 
 # Objective
@@ -79,13 +80,29 @@ mitsuke   Ready    control-plane,master   4d6h   v1.22.2   192.168.1.4   <none> 
 ```
 # Deployment
 
-## Kubernetes Dashboard
+## Calico 
 
-* [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
+* [Calico Installation](https://docs.projectcalico.org/getting-started/kubernetes/self-managed-onprem/onpremises#install-calico-with-kubernetes-api-datastore-50-nodes-or-less)
 
 ```
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/aio/deploy/recommended.yaml
+NAME                                           READY   STATUS    RESTARTS       AGE     IP               NODE      NOMINATED NODE   READINESS GATES
+pod/calico-kube-controllers-69d59fc77d-hp67m   1/1     Running   4 (46m ago)    40h     172.16.187.66    ice-tea   <none>           <none>
+pod/calico-node-jxtzk                          1/1     Running   2 (15h ago)    40h     192.168.1.5      ice-tea   <none>           <none>
+pod/calico-node-ngjtr                          1/1     Running   2 (15h ago)    40h     192.168.1.6      covid     <none>           <none>
+pod/calico-node-txrkf                          1/1     Running   2 (15h ago)    40h     192.168.1.4      mitsuke   <none>           <none>
+
+
+NAME                         DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR            AGE     CONTAINERS    IMAGES                          SELECTOR
+daemonset.apps/calico-node   3         3         3       3            3           kubernetes.io/os=linux   4d22h   calico-node   docker.io/calico/node:v3.20.1   k8s-app=calico-node
+
+NAME                                      READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS                IMAGES                                      SELECTOR
+deployment.apps/calico-kube-controllers   1/1     1            1           4d22h   calico-kube-controllers   docker.io/calico/kube-controllers:v3.20.1   k8s-app=calico-kube-controllers
+
+NAME                                                 DESIRED   CURRENT   READY   AGE     CONTAINERS                IMAGES                                      SELECTOR
+replicaset.apps/calico-kube-controllers-69d59fc77d   1         1         1       40h     calico-kube-controllers   docker.io/calico/kube-controllers:v3.20.1   k8s-app=calico-kube-controllers,pod-template-hash=69d59fc77d
 ```
+
+
 ## MetalLB
 
 ### Installation
@@ -112,3 +129,13 @@ data:
       addresses:
       - 192.168.1.240-192.168.1.254
 ```
+## Kubernetes Ingress Ingix
+
+## Kubernetes Dashboard
+
+* [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
+
+```
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.3.1/aio/deploy/recommended.yaml
+```
+## Publisher/Subscriber
