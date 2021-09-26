@@ -286,3 +286,84 @@ curl -X POST -H "Content-Type: application/json" \
 ```
 {"id":"41c6e9ef-b82f-4646-b032-3b66c83f3050","timestamp":"26-09-2021 17:25:45","description":"description sample...."}
 ```
+# Kubernetes Dashboard Visualization
+
+* Connect to Mitsuke
+ 
+```
+ssh -L 8001:127.0.0.1:8001 username@mitsuke
+```
+
+* Generate token for Kubernetes dashboard
+
+```
+kubectl create serviceaccount kubernetes-dashboard-admin-sa -n kube-system
+
+kubectl create clusterrolebinding kubernetes-dashboard-admin-sa --clusterrole=cluster-admin --serviceaccount=kube-system:kubernetes-dashboard-admin
+```
+
+```
+$ kubectl get secrets -n kube-system
+
+NAME                                             TYPE                                  DATA   AGE
+attachdetach-controller-token-zl6tx              kubernetes.io/service-account-token   3      5d
+bootstrap-signer-token-7vzhk                     kubernetes.io/service-account-token   3      5d
+calico-kube-controllers-token-2xt9s              kubernetes.io/service-account-token   3      5d
+calico-node-token-bhqvt                          kubernetes.io/service-account-token   3      5d
+calicoctl-token-9x797                            kubernetes.io/service-account-token   3      2d1h
+certificate-controller-token-d4dmr               kubernetes.io/service-account-token   3      5d
+clusterrole-aggregation-controller-token-h8g4v   kubernetes.io/service-account-token   3      5d
+coredns-token-2h7t2                              kubernetes.io/service-account-token   3      5d
+cronjob-controller-token-wj888                   kubernetes.io/service-account-token   3      5d
+daemon-set-controller-token-stk8c                kubernetes.io/service-account-token   3      5d
+default-token-tfqmd                              kubernetes.io/service-account-token   3      5d
+deployment-controller-token-qjb5p                kubernetes.io/service-account-token   3      5d
+disruption-controller-token-2gm8q                kubernetes.io/service-account-token   3      5d
+endpoint-controller-token-wqgj2                  kubernetes.io/service-account-token   3      5d
+endpointslice-controller-token-4kg7d             kubernetes.io/service-account-token   3      5d
+endpointslicemirroring-controller-token-lkbmc    kubernetes.io/service-account-token   3      5d
+ephemeral-volume-controller-token-8c6gc          kubernetes.io/service-account-token   3      5d
+expand-controller-token-c5jls                    kubernetes.io/service-account-token   3      5d
+generic-garbage-collector-token-jxj9x            kubernetes.io/service-account-token   3      5d
+horizontal-pod-autoscaler-token-zmq6b            kubernetes.io/service-account-token   3      5d
+job-controller-token-zwvw8                       kubernetes.io/service-account-token   3      5d
+kube-proxy-token-t2zz8                           kubernetes.io/service-account-token   3      5d
+kubernetes-dashboard-admin-sa-token-kbwq2        kubernetes.io/service-account-token   3      26h
+metrics-server-token-8pfcn                       kubernetes.io/service-account-token   3      17h
+namespace-controller-token-fbg4h                 kubernetes.io/service-account-token   3      5d
+node-controller-token-9s8x5                      kubernetes.io/service-account-token   3      5d
+persistent-volume-binder-token-bgdzg             kubernetes.io/service-account-token   3      5d
+pod-garbage-collector-token-9ggpj                kubernetes.io/service-account-token   3      5d
+pv-protection-controller-token-25vbw             kubernetes.io/service-account-token   3      5d
+pvc-protection-controller-token-c2tns            kubernetes.io/service-account-token   3      5d
+replicaset-controller-token-79jqd                kubernetes.io/service-account-token   3      5d
+replication-controller-token-2pt2n               kubernetes.io/service-account-token   3      5d
+resourcequota-controller-token-p7jck             kubernetes.io/service-account-token   3      5d
+root-ca-cert-publisher-token-l5cxg               kubernetes.io/service-account-token   3      5d
+service-account-controller-token-lwsg8           kubernetes.io/service-account-token   3      5d
+service-controller-token-w4vwx                   kubernetes.io/service-account-token   3      5d
+statefulset-controller-token-5prhp               kubernetes.io/service-account-token   3      5d
+token-cleaner-token-tngx4                        kubernetes.io/service-account-token   3      5d
+ttl-after-finished-controller-token-z458q        kubernetes.io/service-account-token   3      5d
+ttl-controller-token-zpx75                       kubernetes.io/service-account-token   3      5d
+```
+
+```
+$ kubectl describe secret kubernetes-dashboard-admin-sa-token-kbwq2 -n kube-system
+Name:         kubernetes-dashboard-admin-sa-token-kbwq2
+Namespace:    kube-system
+Labels:       <none>
+Annotations:  kubernetes.io/service-account.name: kubernetes-dashboard-admin-sa
+              kubernetes.io/service-account.uid: 94877068-f7ef-4a14-beed-3afdf54f1c13
+
+Type:  kubernetes.io/service-account-token
+
+Data
+====
+ca.crt:     1099 bytes
+namespace:  11 bytes
+token:      eyJhbGciOiJSUzI1NiIsImtpZCI6InRQTDRqcTlFNVlIa2xqa3M1STBFTHpFWTlYcXRKYlZtOWQzMW94dTFtQmMifQ.eyJpc3MiOiJrdWJlcm5ldGVzL3NlcnZpY2VhY2NvdW50Iiwia3ViZXJuZXRlcy5pby9zZXJ2aWNlYWNjb3VudC9uYW1lc3BhY2UiOiJrdWJlLXN5c3RlbSIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VjcmV0Lm5hbWUiOiJrdWJlcm5ldGVzLWRhc2hib2FyZC1hZG1pbi1zYS10b2tlbi1rYndxMiIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VydmljZS1hY2NvdW50Lm5hbWUiOiJrdWJlcm5ldGVzLWRhc2hib2FyZC1hZG1pbi1zYSIsImt1YmVybmV0ZXMuaW8vc2VydmljZWFjY291bnQvc2VydmljZS1hY2NvdW50LnVpZCI6Ijk0ODc3MDY4LWY3ZWYtNGExNC1iZWVkLTNhZmRmNTRmMWMxMyIsInN1YiI6InN5c3RlbTpzZXJ2aWNlYWNjb3VudDprdWJlLXN5c3RlbTprdWJlcm5ldGVzLWRhc2hib2FyZC1hZG1pbi1zYSJ9.cPUKk70AArqGtoFQXnS12MYgk5k-HOUxK0tnkiBGan-c0txPi6OVSs1r2881SWhvbqXjpsiI2Ac1BuIe1ayKWOq9WbO72cHvgDFn0zyXeq7v-TrYEoZXXa1RJZWoq9iAaHeEwlQK3JAApT5BVYjXj909wv3oBUV-yw4dNp_7RuhjD-obNd7Rh16aY46w2fYs3BVcz7zVp2D8e7HwQK_hhTXefHNlCBcNrgwqjT7bRLGKz7Ij4IInMSL32q24Zl8nE7ZzZoDHkYLCo18xdh3Sle4acb3zgQ0xFyOPFViU-ETyIIby7ERq9DSNuBOICBrd5zM7GWHLvPIrp5JRKp7s_g
+```
+
+```
+```
