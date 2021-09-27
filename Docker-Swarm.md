@@ -20,7 +20,7 @@
 
   * [VMs configuration][vms-configuration]
 
-[vms-configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Deployment#vms-configuration
+[vms-configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Ubuntu-Server-VMs-on-Hyper-V
 
 # Swarm Cluster Configuration
 
