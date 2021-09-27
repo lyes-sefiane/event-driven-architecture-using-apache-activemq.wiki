@@ -36,7 +36,7 @@
 
 # VMs Configuration
 
-  * [VMs configuration][vms-configuration]
+  * [Ubuntu Server VMs on Hyper-V][vms-configuration]
 
 [vms-configuration]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/Ubuntu-Server-VMs-on-Hyper-V
 
