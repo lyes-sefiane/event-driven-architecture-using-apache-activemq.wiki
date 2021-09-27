@@ -5,7 +5,7 @@
   * [Development Environment][development-environment]
   * [Developmental Test & Evaluation][developmental-test-evaluation]
   * [Deployment][deployment]
-      * [Ubuntu Server VMs on Hyper-V] [ubuntu-server-vms-hyper-v]
+      * [Ubuntu Server VMs on Hyper-V][ubuntu-server-vms-hyper-v]
       * [Docker Swarm][docker-swarm]
       * [Kubernetes][kubernetes]
 
