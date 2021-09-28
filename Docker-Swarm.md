@@ -96,6 +96,9 @@ echo "admin" | docker secret create activemq_password -
 ```
 
 ## Stack Deployment
+
+* [publisher-subscriber-microservices/docker-stack.yml](https://github.com/lyes-s/publisher-subscriber-microservices/blob/master/docker-stack.yml)
+
 ```
 $ docker stack deploy -c docker-stack.yml stack
 
