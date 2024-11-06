@@ -1,4 +1,4 @@
-# Welcome to the Event-Driven Architecture using Apache ActiveMQ wiki!
+
 
 **Included Pages**
 
