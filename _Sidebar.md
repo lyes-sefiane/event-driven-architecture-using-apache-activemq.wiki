@@ -9,7 +9,7 @@
       * [Docker Swarm][docker-swarm]
       * [Kubernetes][kubernetes]
 
-[home]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Event-Driven-Microservices
+[home]: hhttps://github.com/lyes-sefiane/publisher-subscriber-microservices/wiki
 [architecture]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Architecture
 [technology-stack]: https://github.com/lsefiane/publisher-subscriber-microservices/wiki/Technology-Stack
 [the-twelve-factor-app-methodology]: https://github.com/lyes-s/publisher-subscriber-microservices/wiki/The-Twelve-Factor-App-Methodology
