@@ -1,4 +1,4 @@
-* [Event-Driven Microservices][home]
+* [Event-driven Architecture using Apache ActiveMQ][home]
   * [Architecture][architecture]
   * [Technology Stack][technology-stack]
   * [The Twelve Factor App][the-twelve-factor-app-methodology]
