@@ -1,4 +1,4 @@
-Welcome to the publisher-subscriber-microservices wiki!
+Welcome to the Event-Driven Architecture using Apache ActiveMQ Wiki!
 
 * [Event-Driven Microservices][home]
   * [Architecture][architecture]
